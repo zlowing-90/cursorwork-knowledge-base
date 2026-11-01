@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="张力">
+<meta name="description" content="长征历史学习档案：三阶段导读、四渡赤水交互讲解、史实辨析与复习问答。">
+<link rel="icon" href="data:,">
+<title>长征 · 历史学习档案</title>
+<style>
+:root {
+  --bg:#f1eee5; --surface:#fbf9f1; --fg:#202c29;
+  --muted:#626961; --border:#d3d4c7; --accent:#a3442f;
+  --font-display:"Noto Serif SC","Source Han Serif SC","SimSun",serif;
+  --font-body:"Microsoft YaHei","PingFang SC",sans-serif;
+  --font-mono:Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.95 var(--font-body)}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.45;text-wrap:balance}
+p,li{text-wrap:pretty}a{color:inherit;text-underline-offset:5px;overflow-wrap:anywhere}
+a:hover{color:var(--accent)}button,input{font:inherit}button{cursor:pointer}
+button,a,input,summary{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+button:disabled{cursor:default;opacity:.35}svg{display:block;max-width:100%}
+.num,.eyebrow{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.skip{position:fixed;top:-100px;left:16px;background:var(--surface);padding:12px;z-index:50}.skip:focus{top:10px}
+.topbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:1440px;margin:auto;min-height:76px;padding:12px 48px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;white-space:nowrap}
+.brand-seal{display:grid;place-items:center;width:36px;height:40px;border:1px solid var(--accent);font:25px var(--font-display);color:var(--accent)}
+.brand strong{display:block;font:17px var(--font-display);letter-spacing:2px}.brand small{display:block;font:9px var(--font-mono);letter-spacing:2px;margin-top:6px;color:var(--muted)}
+.top-links{display:flex;gap:24px;margin-left:auto}.top-links a{font-size:13px;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.searchbox{display:flex;align-items:center;background:var(--surface);border:1px solid var(--border);width:245px}
+.searchbox input{border:0;min-width:0;width:100%;background:transparent;color:var(--fg);padding:10px 12px;font-size:13px}
+.searchbox button{background:transparent;border:0;color:var(--muted);width:40px;min-height:44px}
+.print-btn{border:0;background:transparent;color:var(--fg);min-height:44px;font-size:13px;padding:4px 8px;white-space:nowrap}
+.print-btn:hover{color:var(--accent)}
+.hero{background:var(--fg);color:var(--bg);position:relative;overflow:hidden}
+.hero-inner{max-width:1440px;min-height:570px;margin:auto;padding:64px 64px 44px;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:36px}
+.hero .eyebrow{color:color-mix(in oklch,var(--bg) 65%,var(--fg));margin:0 0 24px}
+.hero h1{font-size:clamp(68px,8vw,112px);line-height:1.15;letter-spacing:10px;margin:0 0 16px;font-weight:400}
+.hero h2{font-size:clamp(24px,2.5vw,34px);letter-spacing:3px;font-weight:400;margin:0 0 24px}
+.hero-copy>p:not(.eyebrow){font-size:14px;line-height:2.1;color:color-mix(in oklch,var(--bg) 74%,var(--fg));max-width:32em}
+.hero-actions{display:flex;gap:22px;align-items:center;margin:32px 0 26px;flex-wrap:wrap}
+.primary-link{display:inline-flex;align-items:center;gap:34px;padding:13px 22px;background:var(--bg);color:var(--fg);font-size:14px;text-decoration:none;min-height:50px}
+.primary-link:hover{background:var(--surface);color:var(--fg)}.secondary-link{font-size:13px;color:var(--bg)}.secondary-link:hover{color:var(--surface)}
+.hero-foot{font:10px/1.8 var(--font-mono);letter-spacing:1px;color:color-mix(in oklch,var(--bg) 55%,var(--fg))}
+.hero-figure{margin:0;position:relative}.hero-figure svg{width:100%;overflow:visible}.hero-figure figcaption{text-align:right;font-size:10px;color:color-mix(in oklch,var(--bg) 60%,var(--fg));letter-spacing:1px;margin-top:8px}
+.terrain{fill:none;stroke:var(--bg);stroke-width:1;opacity:.12}.route-line{fill:none;stroke:var(--bg);stroke-width:2;stroke-dasharray:5 6;opacity:.7}.route-dot{fill:var(--bg);stroke:var(--fg);stroke-width:4}.route-label{fill:var(--bg);font:14px var(--font-body)}.route-date{fill:var(--bg);font:10px var(--font-mono);opacity:.6}.figure-caption{fill:var(--bg);font:10px var(--font-mono);letter-spacing:2px;opacity:.5}
+.phase-road{max-width:1312px;margin:0 auto;padding:42px 0 50px;border-bottom:1px solid var(--border)}
+.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:25px}.section-heading h2{font-size:28px;margin:5px 0 0;font-weight:400}.section-heading p{font-size:12px;color:var(--muted);margin:0}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.phase{position:relative;padding:23px 28px 20px 0;text-decoration:none;border-top:2px solid var(--fg)}
+.phase+.phase{padding-left:28px;border-left:1px solid var(--border)}.phase time{font:12px var(--font-mono);color:var(--muted)}
+.phase h3{font-size:23px;margin:13px 0 10px;font-weight:400}.phase p{font-size:13px;line-height:1.9;color:var(--muted);margin:0 0 20px;max-width:27em}.phase .phase-foot{display:flex;justify-content:space-between;gap:15px;font-size:12px}.phase b{font-weight:400}.phase:hover{background:var(--surface);color:var(--fg)}.phase:hover .phase-foot{color:var(--accent)}
+.layout{max-width:1312px;margin:auto;display:grid;grid-template-columns:218px minmax(0,1fr);gap:60px;padding:50px 0 80px;align-items:start}
+.sidebar{position:sticky;top:108px;align-self:start}.sidebar-title{margin:0 0 20px}.sidebar nav{display:flex;flex-direction:column;gap:2px}.sidebar nav a{display:flex;align-items:center;gap:18px;min-height:46px;padding:9px 12px;text-decoration:none;font-size:13px}.sidebar nav .num{font-size:10px;color:var(--muted)}.sidebar nav a[aria-current="page"]{background:var(--fg);color:var(--surface)}.sidebar nav a[aria-current="page"] .num{color:var(--surface)}.sidebar nav a:hover:not([aria-current]){background:var(--surface)}
+.sidebar details{border-top:1px solid var(--border);margin-top:26px;padding-top:18px;font-size:12px;color:var(--muted)}.sidebar summary{cursor:pointer;min-height:44px}.sidebar p{margin:8px 0;line-height:1.9}.sidebar ul{padding-left:18px}.mobile-nav-toggle{display:none}
+main{min-width:0}.reading-top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 0 20px;border-bottom:1px solid var(--border);margin-bottom:35px}.reading-top p{margin:0}.reading-top small{font-size:11px;color:var(--muted)}
+.chapter{max-width:820px;padding-bottom:30px}.chapter h2{font-size:clamp(28px,3.2vw,42px);font-weight:400;margin:0 0 28px;letter-spacing:1px}
+.chapter h3{font-size:25px;margin:48px 0 18px;padding-top:22px;border-top:1px solid var(--border);font-weight:500}
+.chapter h4{font-size:19px;margin:30px 0 12px}.chapter p{margin:18px 0;line-height:2.05;font-size:15px}
+.chapter>p:first-of-type{font-size:18px;line-height:1.9;padding:22px 26px;background:var(--surface);border-left:3px solid var(--accent);margin:0 0 25px}
+.chapter>p:first-of-type strong{font-weight:400}.chapter ul,.chapter ol{padding-left:23px}.chapter li{margin:12px 0;font-size:15px;line-height:2}
+.chapter code{font:12px var(--font-mono);background:color-mix(in oklch,var(--fg) 5%,var(--bg));padding:3px 5px;overflow-wrap:anywhere}
+.chapter a[href^="#sources--"],#step-body a[href^="#sources--"]{font:11px var(--font-mono);vertical-align:super;margin:0 3px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--border)}
+.chapter a[href^="#sources--"]:hover{color:var(--accent);border-color:var(--accent)}
+.chapter details{border-bottom:1px solid var(--border);padding:8px 0}.chapter details:first-of-type{border-top:1px solid var(--border)}
+.chapter summary{cursor:pointer;min-height:64px;padding:16px 12px 16px 0;font-weight:500;line-height:1.9}.chapter details[open]{background:var(--surface);padding:10px 20px}.chapter details p{font-size:14px;color:var(--muted)}
+.search-results{min-height:50vh}.search-results h2{font:32px var(--font-display);margin:0 0 20px}.search-meta{font-size:13px;color:var(--muted)}.result{display:block;text-decoration:none;padding:24px 0;border-top:1px solid var(--border);max-width:820px}.result strong{display:block;font:22px var(--font-display)}.result p{font-size:14px;color:var(--muted);margin:10px 0}.result:hover strong{text-decoration:underline}mark{background:color-mix(in oklch,var(--accent) 15%,var(--surface));color:var(--fg)}
+.feature-link{background:var(--fg);color:var(--bg);padding:30px 34px;margin:0 0 44px;display:grid;grid-template-columns:1fr auto;gap:25px;text-decoration:none}.feature-link h2{font-size:28px;font-weight:400;margin:8px 0 10px}.feature-link p{font-size:13px;opacity:.75;margin:0}.feature-link .eyebrow{color:var(--bg);opacity:.65}.feature-link .feature-arrow{font:48px var(--font-display);align-self:center}.feature-link:hover{color:var(--surface);background:color-mix(in oklch,var(--fg) 92%,var(--accent))}
+.lab{margin-bottom:48px}.lab-header{margin-bottom:22px;display:flex;justify-content:space-between;align-items:end;gap:20px}.lab-header h2{font-size:32px;font-weight:400;margin:8px 0}.lab-header p{font-size:12px;color:var(--muted);margin:0}.lab-count{font:44px var(--font-display);line-height:1.2;white-space:nowrap}.lab-count small{font:15px var(--font-mono);color:var(--muted)}
+.step-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-bottom:1px solid var(--border);margin-bottom:0}.step-choices button{background:transparent;border:0;border-bottom:3px solid transparent;color:var(--muted);min-height:62px;padding:10px 8px;font-size:13px}.step-choices button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:bold}.step-choices button:hover{background:var(--surface)}
+.lab-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--border);border-top:0;background:var(--surface)}
+.river-figure{margin:0;padding:20px;align-self:start}.river-figure svg{width:100%}.river-figure figcaption{font-size:10px;color:var(--muted);line-height:1.8;text-align:center;margin:6px 0 8px}
+.river-band{stroke:var(--border);stroke-width:38;opacity:.45;fill:none}.river-center{stroke:var(--muted);stroke-width:1;opacity:.3;fill:none}.bank-label{fill:var(--muted);font:12px var(--font-body)}.cross-line{stroke:var(--border);stroke-width:2;fill:none}.cross-line.active{stroke:var(--accent);stroke-width:3}.cross-date{fill:var(--muted);font:11px var(--font-mono)}.cross-date.active{fill:var(--accent);font-weight:bold}.cross-dot{fill:var(--border);stroke:var(--surface);stroke-width:3}.cross-dot.active{fill:var(--accent)}.cross-arrow{fill:var(--accent)}
+#step-panel{padding:25px 25px 20px;border-left:1px solid var(--border)}#step-title{font:23px/1.6 var(--font-display);margin:0 0 18px}#step-body p{font-size:13px;line-height:2;margin:13px 0}#step-body p:first-child{font:11px/1.8 var(--font-mono);color:var(--muted)}#step-body strong{font-weight:600}
+.step-controls{display:flex;justify-content:space-between;gap:15px;margin-top:18px}.step-controls button{background:transparent;border:1px solid var(--border);padding:8px 18px;min-height:44px;color:var(--fg);font-size:12px}.step-controls button:not(:disabled):hover{background:var(--fg);color:var(--surface)}
+.chapter-end{display:flex;justify-content:space-between;gap:18px;border-top:1px solid var(--border);padding-top:24px;max-width:820px;margin-top:25px}.chapter-end button{border:0;background:transparent;padding:10px 0;color:var(--fg);font-size:13px;text-align:left;min-height:44px}.chapter-end button:hover:not(:disabled){color:var(--accent)}
+footer{max-width:1312px;margin:0 auto 32px;padding:28px 0;border-top:1px solid var(--border);display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;font-size:11px;color:var(--muted)}footer strong{font:18px var(--font-display);color:var(--fg);letter-spacing:3px}
+.screen-reader{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}[hidden]{display:none!important}
+@media(min-width:1500px){.hero-inner{min-height:610px}}
+@media(max-width:1400px){.phase-road,.layout,footer{margin-left:48px;margin-right:48px}.hero-inner{padding-left:48px;padding-right:48px}.layout{gap:42px;grid-template-columns:190px minmax(0,1fr)}}
+@media(max-width:1100px){.top-links{display:none}.searchbox{margin-left:auto}.hero-inner{gap:18px}.hero h1{font-size:84px}.layout{grid-template-columns:170px minmax(0,1fr);gap:32px}.lab-grid{grid-template-columns:1fr}.river-figure{max-width:450px;margin:auto;width:100%}#step-panel{border-left:0;border-top:1px solid var(--border)}}
+@media(max-width:920px){.topbar-inner{padding:12px 20px;gap:14px;flex-wrap:wrap;min-height:70px}.brand strong{font-size:15px}.brand small{font-size:8px}.searchbox{width:210px}.print-btn{display:none}.hero-inner{grid-template-columns:1fr;padding:42px 24px 22px;gap:0;min-height:0}.hero h1{font-size:80px}.hero h2{font-size:27px}.hero-copy>p:not(.eyebrow){font-size:13px}.hero-actions{margin:24px 0}.hero-figure{max-width:560px;width:100%;margin:12px auto 0}.hero-figure figcaption{text-align:center}.phase-road,.layout,footer{margin-left:24px;margin-right:24px}.phase-road{padding:28px 0}.section-heading{align-items:start;flex-direction:column;gap:8px}.phases{grid-template-columns:1fr}.phase,.phase+.phase{padding:20px 0;border-left:0}.phase h3{font-size:23px;margin:6px 0}.phase p{max-width:none;margin-bottom:12px}.phase .phase-foot{margin-top:12px}.layout{grid-template-columns:1fr;gap:26px;padding:28px 0 48px}.sidebar{position:static}.sidebar-title,.sidebar details{display:none}.mobile-nav-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--border);padding:12px 16px;min-height:48px;color:var(--fg);font-size:13px}.sidebar nav{display:none;background:var(--surface);padding:10px}.sidebar.open nav{display:flex}.sidebar nav a{min-height:44px}.reading-top{margin-bottom:26px;padding-bottom:16px}.reading-top small{display:none}.chapter h2{font-size:29px}.chapter h3{font-size:22px}.chapter p,.chapter li{font-size:15px}.chapter>p:first-of-type{font-size:16px;padding:20px}.feature-link{padding:24px;margin-bottom:28px}.feature-link h2{font-size:24px}.lab-header h2{font-size:26px}.lab-count{font-size:34px}.lab-header{align-items:start}.step-choices{grid-template-columns:1fr}.step-choices button{min-height:46px;border-bottom-width:2px}.lab-grid{grid-template-columns:1fr}.river-figure{padding:18px;width:100%;max-width:430px}#step-panel{padding:22px}.chapter-end{flex-wrap:wrap}.chapter li{overflow-wrap:anywhere}footer{font-size:10px}.hero-foot{font-size:9px}}
+@media(max-width:480px){.topbar-inner{gap:10px}.searchbox{width:100%;order:3}.topbar{position:relative}.hero h1{font-size:72px}.hero-inner{padding-top:32px}.hero .eyebrow{font-size:9px}.hero h2{font-size:23px}.hero-figure{margin-top:25px}.hero-figure figcaption{font-size:9px}.hero-actions{gap:15px}.primary-link{padding:11px 18px;font-size:13px}.section-heading h2{font-size:25px}.phase-road,.layout,footer{margin-left:20px;margin-right:20px}.feature-link{grid-template-columns:1fr}.feature-arrow{display:none}.lab-count{font-size:28px}.lab-header p{font-size:11px}.reading-top{font-size:11px}.chapter h2{font-size:27px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:var(--surface);font-size:11pt}.topbar,.hero,.phase-road,.sidebar,.lab,.feature-link,.reading-top,.chapter-end,.search-results,.skip{display:none!important}.layout{display:block;margin:0;padding:0}.chapter[hidden],.chapter{display:block!important;max-width:none;break-before:page}.chapter:first-of-type{break-before:auto}.chapter h2{font-size:23pt}.chapter h3{font-size:16pt;break-after:avoid}.chapter p,.chapter li{font-size:11pt;orphans:3;widows:3}.chapter details{break-inside:avoid}.chapter>p:first-of-type{font-size:12pt}footer{margin:20px 0}a{text-decoration:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#home"><span class="brand-seal" aria-hidden="true">征</span><span><strong>历史学习档案</strong><small>THE LONG MARCH · FIELD NOTES</small></span></a>
+    <div class="top-links"><a href="#overview">三阶段总览</a><a href="#chishui">四渡赤水</a><a href="#review">复习问答</a></div>
+    <div class="searchbox"><label class="screen-reader" for="search">检索整套知识库</label><input id="search" type="search" placeholder="搜索事件、人物、地名" autocomplete="off"><button id="clear" type="button" aria-label="清空搜索">×</button></div>
+    <button class="print-btn" id="print" type="button" title="打印或保存整套知识库为PDF">打印全书 ↗</button>
+  </div>
+</header>
+<section class="hero" id="hero" data-od-id="cover" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">专题 001 / 中国近现代史 / 1934—1936</p>
+      <h1 id="hero-title">长征</h1>
+      <h2>在困境中，寻找出路。</h2>
+      <p>一段不断作出选择的历史。<br>从第五次反“围剿”到遵义，从赤水河畔到陕北，<br>循着事件、决策与人的代价，理解这场转折。</p>
+      <div class="hero-actions"><a class="primary-link" href="#stage-one">开始阅读第一阶段 <span aria-hidden="true">↗</span></a><a class="secondary-link" href="#chishui">进入四渡赤水讲解 →</a></div>
+      <div class="hero-foot">三个阶段详解 / 四渡赤水互动专题<br>2026.11.01 整理 · 基于公开党史与军事史资料</div>
+    </div>
+    <figure class="hero-figure">
+      <svg viewBox="0 0 640 490" role="img" aria-labelledby="journey-title journey-desc">
+        <title id="journey-title">长征主要时间节点</title><desc id="journey-desc">按时间串联1934年出发、1935年遵义会议、渡过金沙江、到达吴起镇和1936年三大主力会师。此图是时间顺序插画，不是地图。</desc>
+        <g class="terrain">
+          <path d="M30 350 C-25 250 110 290 70 170 S150 0 235 55 310 10 370 45 450 115 530 60 650 120 615 200 680 280 585 340 510 490 420 440 350 490 260 450 140 490 100 410 35 430 30 350Z"/>
+          <path d="M55 340 C0 250 140 275 95 180 S160 35 235 80 310 35 365 70 445 140 520 90 615 140 590 200 645 270 560 320 490 455 420 415 345 460 270 425 165 455 130 390 65 410 55 340Z"/>
+          <path d="M80 330 C30 245 160 260 120 190 S170 65 235 105 315 60 360 95 440 160 505 120 585 160 565 205 615 260 540 305 470 425 420 390 345 435 280 400 190 425 160 370 90 390 80 330Z"/>
+          <path d="M110 320 C65 245 185 250 150 205 S180 95 240 135 310 90 355 125 435 190 490 150 555 180 540 215 580 250 515 290 455 395 420 365 345 405 290 375 210 390 190 350 115 370 110 320Z"/>
+          <path d="M145 310 C100 245 205 245 180 220 S195 130 250 165 305 125 355 160 425 220 475 185 520 205 515 225 545 250 490 275 435 360 415 340 345 375 300 350 235 360 220 325 150 345 145 310Z"/>
+          <path d="M180 300 C140 250 230 240 215 230 S220 170 265 195 310 160 355 190 425 245 455 220 485 225 480 240 510 250 465 260 420 330 400 320 350 345 310 325 260 335 250 305 190 320 180 300Z"/>
+          <path d="M235 285 C200 240 280 245 265 225 S290 200 330 220 350 205 380 235 435 265 425 285 395 285 370 305 330 290 300 300 255 285 235 285Z"/>
+        </g>
+        <path class="route-line" d="M105 381 C180 430 240 330 222 296 S170 232 258 231 380 295 382 211 350 123 452 137 540 130 539 67"/>
+        <g><circle class="route-dot" cx="105" cy="381" r="6"/><text class="route-label" x="45" y="357">离开中央苏区</text><text class="route-date" x="45" y="335">1934.10</text></g>
+        <g><circle class="route-dot" cx="222" cy="296" r="6"/><text class="route-label" x="130" y="272">遵义会议</text><text class="route-date" x="130" y="250">1935.01</text></g>
+        <g><circle class="route-dot" cx="382" cy="211" r="6"/><text class="route-label" x="400" y="220">渡过金沙江</text><text class="route-date" x="400" y="196">1935.05</text></g>
+        <g><circle class="route-dot" cx="452" cy="137" r="6"/><text class="route-label" x="340" y="115">到达吴起镇</text><text class="route-date" x="340" y="93">1935.10</text></g>
+        <g><circle class="route-dot" cx="539" cy="67" r="6"/><text class="route-label" x="447" y="42">三大主力会师</text><text class="route-date" x="447" y="20">1936.10</text></g>
+        <text class="figure-caption" x="40" y="470">A JOURNEY OF DECISIONS</text>
+      </svg>
+      <figcaption>时间节点意象图 · 不表示真实地理位置、路线或距离</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="phase-road" id="phase-road" data-od-id="three-phases" aria-labelledby="phase-title">
+  <div class="section-heading"><div><span class="eyebrow">READ THE HISTORY IN THREE ACTS</span><h2 id="phase-title">先看全局，再走进每一次选择。</h2></div><p>以中央红军为主线的学习划分</p></div>
+  <div class="phases">
+    <a class="phase" href="#stage-one"><time>01 / 1934.10 — 1935.01</time><h3>被迫转移，酝酿转折</h3><p>为什么第五次反“围剿”失败？从湘江到遵义，指挥方式怎样逐步改变？</p><div class="phase-foot"><b>第一阶段 · 详细解读</b><span aria-hidden="true">↗</span></div></a>
+    <a class="phase" href="#stage-two"><time>02 / 1935.01 — 1935.10</time><h3>在机动中，寻找出路</h3><p>四渡赤水如何争取主动？越过雪山草地后，为什么还需要稳定的落脚点？</p><div class="phase-foot"><b>第二阶段 · 详细解读</b><span aria-hidden="true">↗</span></div></a>
+    <a class="phase" href="#stage-three"><time>03 / 1935.10 — 1936.10</time><h3>落脚西北，主力会合</h3><p>从直罗镇、东征西征到甘孜会师，理解各路主力怎样重新走到一起。</p><div class="phase-foot"><b>第三阶段 · 详细解读</b><span aria-hidden="true">↗</span></div></a>
+  </div>
+</section>
+<div class="layout" id="reading-layout">
+  <aside class="sidebar" aria-label="阅读导航">
+    <p class="sidebar-title eyebrow">CONTENTS / 阅读目录</p>
+    <button type="button" class="mobile-nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="chapter-nav"><span id="mobile-label">阅读目录</span><span aria-hidden="true">＋</span></button>
+    <nav id="chapter-nav" aria-label="章节"><a href="#home" data-nav="home"><span class="num">00</span>阅读入口</a>
+<a href="#overview" data-nav="overview"><span class="num">01</span>三阶段总览</a>
+<a href="#stage-one" data-nav="stage-one"><span class="num">02</span>第一阶段</a>
+<a href="#stage-two" data-nav="stage-two"><span class="num">03</span>第二阶段</a>
+<a href="#stage-three" data-nav="stage-three"><span class="num">04</span>第三阶段</a>
+<a href="#chishui" data-nav="chishui"><span class="num">05</span>四渡赤水</a>
+<a href="#facts" data-nav="facts"><span class="num">06</span>史实辨析</a>
+<a href="#review" data-nav="review"><span class="num">07</span>复习问答</a>
+<a href="#sources" data-nav="sources"><span class="num">08</span>来源与维护</a></nav>
+    <details><summary>怎样阅读这套知识库</summary><p>正文中来源编号可直接跳转资料目录。复习页先作答，再展开答案。</p><p>史实、解释与证据边界分开记录；三个阶段均有详细讲解。</p></details>
+  </aside>
+  <main id="main" tabindex="-1">
+    <p class="screen-reader" id="live" role="status" aria-live="polite"></p>
+    <div class="reading-top" id="reading-top"><p class="eyebrow" id="reading-label">FIELD NOTES / 阅读入口</p><small>先理解处境，再评价选择。</small></div>
+    <a class="feature-link" id="home-feature" href="#chishui"><div><span class="eyebrow">特别专题 / INTERACTIVE EXPLAINER</span><h2>四渡赤水，为什么厉害？</h2><p>四次渡河，逐次观察处境、行动与局势变化。</p></div><span class="feature-arrow" aria-hidden="true">↗</span></a>
+    <section class="search-results" id="results" data-od-id="search" aria-label="搜索结果" hidden></section>
+    <section class="lab" id="lab" data-od-id="crossing-explorer" aria-labelledby="lab-title" hidden>
+      <div class="lab-header"><div><span class="eyebrow">1935 / DECISIONS IN MOTION</span><h2 id="lab-title">四次渡河，局势怎样改变？</h2><p>选择一个阶段，同时阅读行动示意与决策说明。</p></div><div class="lab-count"><span id="step-count">01</span><small> / 04</small></div></div>
+      <div class="step-choices" role="group" aria-label="选择渡河阶段"><button type="button" data-step="0">01 一渡 · 西渡</button><button type="button" data-step="1">02 二渡 · 东返</button><button type="button" data-step="2">03 三渡 · 西渡</button><button type="button" data-step="3">04 四渡 · 东返</button></div>
+      <div class="lab-grid">
+        <figure class="river-figure">
+          <svg viewBox="0 0 420 440" role="img" aria-labelledby="cross-title cross-desc"><title id="cross-title">四渡赤水的行动方向示意</title><desc id="cross-desc">自上而下表示一月至三月的四次行动，西渡、东渡交替。高亮线条对应当前选择，不表示真实渡口位置或距离。</desc>
+            <path class="river-band" d="M220 45 C160 95 260 130 205 185 S260 265 205 315 240 365 205 402"/><path class="river-center" d="M220 45 C160 95 260 130 205 185 S260 265 205 315 240 365 205 402"/>
+            <text class="bank-label" x="35" y="30">西侧方向</text><text class="bank-label" x="315" y="30">东侧方向</text><text class="bank-label" x="188" y="425">赤水河</text>
+            <defs><marker id="cross-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="cross-arrow" d="M0 0 L10 5 L0 10Z"/></marker></defs>
+            <g data-cross="0"><text class="cross-date" x="38" y="75">01.29 / 一渡</text><path class="cross-line" d="M355 102 C290 81 150 125 65 102"/><circle class="cross-dot" cx="355" cy="102" r="5"/></g>
+            <g data-cross="1"><text class="cross-date" x="38" y="165">02.18—21 / 二渡</text><path class="cross-line" d="M65 192 C150 214 295 173 355 192"/><circle class="cross-dot" cx="65" cy="192" r="5"/></g>
+            <g data-cross="2"><text class="cross-date" x="38" y="255">03.16—17 / 三渡</text><path class="cross-line" d="M355 282 C280 261 155 304 65 282"/><circle class="cross-dot" cx="355" cy="282" r="5"/></g>
+            <g data-cross="3"><text class="cross-date" x="38" y="345">03.21—22 / 四渡</text><path class="cross-line" d="M65 372 C155 394 285 350 355 372"/><circle class="cross-dot" cx="65" cy="372" r="5"/></g>
+          </svg>
+          <figcaption>按时间自上而下排列 · 简化主力行动方向<br>不表示真实地形、渡口位置或间距</figcaption>
+        </figure>
+        <div id="step-panel" aria-live="polite"><h3 id="step-title"></h3><div id="step-body"></div></div>
+      </div>
+      <div class="step-controls"><button type="button" id="prev">← 上一次渡河</button><button type="button" id="next">下一次渡河 →</button></div>
+    </section>
+    <section class="chapter" id="home" data-doc="home" data-label="阅读入口" data-od-id="home"><h2 id="home--h1">长征历史知识库</h2>
+<p><strong>核心结论：理解长征，需要把军事压力、资源条件、组织决策和普通人的代价放在一起，观察红军怎样在持续变化的处境中寻找出路。</strong></p>
+<p>这套知识库起于观看长征题材电视剧后的提问。它保存讨论的历史主线，并把解释、证据和有待深化的问题分开，方便边看剧、边核查、边复习。</p>
+<h3 id="home--h2">从这里开始</h3>
+<ul>
+<li><a href="#home">打开离线阅读页</a>：下载本专题后用浏览器打开，支持全文搜索、章节阅读、四渡赤水逐步讲解和问答复习。GitHub 文件页展示 HTML 源码，不等于已经开通网站托管。</li>
+<li><a href="#overview">01 三阶段总览</a>：先建立1934—1936年的整体框架。</li>
+<li><a href="#stage-one">02 第一阶段：从第五次反“围剿”到遵义会议</a>：理解失败原因、湘江损失和纠错过程。</li>
+<li><a href="#stage-two">03 第二阶段：从遵义到陕北</a>：把川黔滇机动、雪山草地、战略分歧与陕北落脚连起来。</li>
+<li><a href="#stage-three">08 第三阶段：从陕北立足到三大主力会师</a>：详解直罗镇、瓦窑堡、东征西征、甘孜会师与共同北上；文件编号保留，阅读顺序紧接第二阶段。</li>
+<li><a href="#chishui">04 四渡赤水：逐次还原决策</a>：重点看每次行动的处境、判断、变化和代价。</li>
+<li><a href="#facts">05 人物、术语与史实辨析</a>：集中处理容易混淆的概念。</li>
+<li><a href="#review">06 复习问答与观剧笔记</a>：先作答，再展开答案，检验是否能用自己的话解释。</li>
+<li><a href="#sources">07 来源与维护说明</a>：查看证据范围、材料局限和更新办法。</li>
+</ul>
+<h3 id="home--h3">三种读法</h3>
+<p><strong>十分钟建立框架</strong>：读总览，再读史实辨析，最后尝试复习题1、3、7。</p>
+<p><strong>分阶段深入理解</strong>：依次读第一阶段、第二阶段、四渡赤水和第三阶段；每章结束后用“处境—选择—结果—代价”复述。</p>
+<p><strong>配合电视剧阅读</strong>：按当前剧情查事件；把人物对话、心理描写与可核查的日期、决议、行动分开记录。</p>
+<h3 id="home--h4">本版覆盖范围</h3>
+<p>三个阶段均已详细整理，四渡赤水另设互动专题。第三阶段连起陕北立足、红二和红四方面军北上、三大主力会师与抗日合作；会师后的山城堡、西安事变和西路军仅作背景延伸，尚未完成独立专题研究。</p>
+<p>三阶段是本知识库的教学划分，前半段以中央红军为主线，并非全部红军共享一条路线。红二十五军、红四方面军、红二及红六军团的经历需要分别研究。</p>
+<h3 id="home--h5">怎样区分内容性质</h3>
+<ul>
+<li><strong>史实</strong>：有公开资料支持的日期、行动和组织调整，正文使用来源编号。</li>
+<li><strong>解释</strong>：把事件联系起来的军事或组织分析，不能当成当事人的原话或心理记录。</li>
+<li><strong>边界</strong>：来源不一致、统计口径不统一或未展开的问题，明确保留说明。</li>
+</ul>
+<p>提炼方法采用费曼技巧解释术语，用四步思维法拆分事件、归纳原因、连接前后关系，再形成可复述的结论。历史上的结果并不意味着当事人事先知道终点。</p>
+<h3 id="home--h6">关联知识</h3>
+<ul>
+<li><a href="../../../00-index/INDEX.md">知识库总索引</a></li>
+<li><a href="../../提炼总结/思维模型与方法论.md">思维模型与方法论</a>：只作为学习和表达工具，不能替代史料证明。</li>
+</ul>
+<p>编写日期：2026-11-01。Markdown 是内容主版本，离线页由正文生成；维护方法见来源说明。</p></section>
+<section class="chapter" id="overview" data-doc="overview" data-label="三阶段总览" data-od-id="overview"><h2 id="overview--h1">长征的三个学习阶段</h2>
+<p><strong>核心结论：长征的主线是被迫转移、调整指挥与寻找出路，最终在西北获得落脚点并完成主力会合。</strong></p>
+<p>提炼方法：按主要问题变化划分三个学习阶段；时间分界用于阅读，不表示各路红军行动完全同步。</p>
+<h3 id="overview--h2">第一阶段：被迫转移与纠错酝酿</h3>
+<p>时间：1934年10月—1935年1月，以遵义会议为转折节点。解释原因时需要前溯1933年秋开始的第五次反“围剿”。</p>
+<p>中央苏区面临国民党军推进与封锁，红军的战略战术失误进一步恶化局势。主力撤离后，转移方式和路线选择仍有问题；湘江战役的重大损失推动了对指挥的反思。通道、黎平、猴场的讨论与决策，为遵义会议创造条件。<a href="#sources--s01">S01</a><a href="#sources--s03">S03</a><a href="#sources--s04">S04</a></p>
+<p>关键问题：为什么以前能打赢，这次却失败？为什么已经损失惨重，还需要连续几次会议才能改变方向？</p>
+<h3 id="overview--h3">第二阶段：机动作战与寻找落脚点</h3>
+<p>时间：1935年1月—1935年10月，以中央红军到达陕北为阶段终点。</p>
+<p>遵义会议后的调整还在继续。红军通过四渡赤水及其后的南渡乌江、转战云南、渡过金沙江，摆脱一轮大包围；随后还要渡大渡河、翻雪山、过草地，并面对与红四方面军会合后的战略分歧。1935年10月19日，陕甘支队到达吴起镇。<a href="#sources--s01">S01</a><a href="#sources--s09">S09</a><a href="#sources--s10">S10</a></p>
+<p>关键问题：兵力劣势怎样转化成局部行动优势？脱离追兵后，为什么仍然需要一个能够供给和发展的根据地？</p>
+<h3 id="overview--h4">第三阶段：巩固西北与三大主力会师</h3>
+<p>时间：1935年10月—1936年10月。详细过程见<a href="#stage-three">第三阶段专章</a>。</p>
+<p>中央红军到达陕北后，红二、红四方面军仍在转移。西北根据地的巩固、各路部队的北上和抗日民族统一战线政策的发展，共同构成这一阶段的背景。</p>
+<p>1936年10月9日，红一、红四方面军在会宁会师；10月22日，红二方面军在将台堡与红一方面军会师。三大主力会师标志着长征胜利结束。将台堡当时属甘肃，今属宁夏。<a href="#sources--s12">S12</a><a href="#sources--s13">S13</a></p>
+<p>关键问题：到达一个地方后，怎样才能站住脚？不同部队怎样重新形成共同的战略行动？</p>
+<h3 id="overview--h5">必须分开的两个终点</h3>
+<ul>
+<li>1935年10月：中央红军主力结束长征，到达陕北。</li>
+<li>1936年10月：三大主力会师，整体长征叙事通常以此为终点。</li>
+</ul>
+<p>不同部队的路线、里程、起止时间不能互相套用。“二万五千里”通常用于中央红军主力长征的表述。<a href="#sources--s01">S01</a></p>
+<h3 id="overview--h6">学习视角</h3>
+<p>每个事件依次问：当时掌握什么信息？有哪些可以采取的行动？为什么这样选择？结果是否符合预期？哪些人承担了代价？</p>
+<p>继续阅读：<a href="#stage-one">第一阶段</a> · <a href="#stage-two">第二阶段</a> · <a href="#stage-three">第三阶段</a> · <a href="#sources">来源目录</a> · <a href="#home">返回入口</a></p></section>
+<section class="chapter" id="stage-one" data-doc="stage-one" data-label="第一阶段" data-od-id="stage-one"><h2 id="stage-one--h1">第一阶段：从第五次反“围剿”到遵义会议</h2>
+<p><strong>核心结论：敌方战略变化、根据地物质压力和红军指挥失误相互叠加；撤离后的严重损失，又促使路线与领导方式逐步调整。</strong></p>
+<p>提炼方法：以因果链串联事件，区分军事条件、决策方式和个人作用。这里的“红军”主要指中央红军。</p>
+<h3 id="stage-one--h2">1. 敌人改变了打法</h3>
+<p>中央苏区位于赣南、闽西一带。红军熟悉地形，有根据地群众支持，能够通过集中兵力攻击孤立或运动中的敌军。在整体兵力较少时，仍有机会获得局部优势。</p>
+<p>1933年秋开始的第五次“围剿”，国民党方面更加重视碉堡、道路、逐步推进与经济封锁。直接进攻中央根据地的兵力，官方军事史常用约50万人的统计。<a href="#sources--s02">S02</a></p>
+<p><strong>解释</strong>：碉堡可以保护占领区和交通线，让推进部队相互依托；封锁则影响物资流通。红军的活动空间受到挤压，过去寻找孤立敌军的机会更难出现。敌人数量多只是一个条件，打法变化同样重要。</p>
+<h3 id="stage-one--h3">2. 红军采用了难以承受的作战方式</h3>
+<p>博古、李德主导的军事指挥强调守住地区，采用阵地防御和“短促突击”等办法。红军缺少足够重火力和稳定补充，却投入大量正面攻防。</p>
+<p>1934年4月，广昌保卫战集中体现了这种矛盾：广昌是中央苏区北面的重要门户，保卫它具有现实理由；但投入主力进行阵地争夺，付出重大损失后仍于4月28日撤出。<a href="#sources--s05">S05</a></p>
+<p><strong>解释</strong>：守土与保存主力都是实际需要。丢失地区会失去人口、粮食和政权基础；主力被消耗又会削弱继续保卫根据地的能力。问题在于是否根据火力、补给、地形与敌情调整优先次序。</p>
+<p>不能把教训概括成“阵地战一定错误”。同一种战法在不同条件下可能有不同结果。第五次反“围剿”的失败，需要同时解释敌军压力、物质条件与自身指挥失误。</p>
+<h3 id="stage-one--h4">3. 为什么没有及时纠正</h3>
+<p>当时博古在中央负总的责任，军事顾问李德具有很大的指挥影响。1934年筹备转移时成立博古、李德、周恩来组成的“三人团”，政治、军事主要由前两者负责，周恩来督促军事计划落实和准备工作。<a href="#sources--s06">S06</a></p>
+<p>毛泽东在1932年宁都会议后离开红军主要军事领导岗位。但随后第四次反“围剿”仍在周恩来、朱德等指挥下获胜。<a href="#sources--s07">S07</a><a href="#sources--s08">S08</a></p>
+<p><strong>解释</strong>：个人作用很重要，但不能把整个过程写成某个人离开就必然失败。还应研究哪种意见能够进入决策，前线反馈怎样影响计划，既定判断为什么迟迟没有调整。决策结构与经验使用方式，是连接人物和战场结果的环节。</p>
+<h3 id="stage-one--h5">4. 1934年秋：撤离中央苏区</h3>
+<p>广昌失守后，中共中央开始筹划战略转移。1934年10月，中央红军主力及中央机关从于都等地出发，原定向湘西方向转移，与红二、红六军团会合。<a href="#sources--s01">S01</a><a href="#sources--s06">S06</a></p>
+<p>转移队伍包括机关、后勤人员和设备，过多笨重器材拖慢了行军。机器本身具有价值，但在突围中，运输负担会延长后卫和掩护部队的作战时间。<a href="#sources--s03">S03</a></p>
+<p><strong>解释</strong>：这是一项艰难的取舍。保存政权和生产设施与提高部队速度之间存在冲突。时间损失又会变成敌军的部署机会和掩护部队的伤亡。</p>
+<p>出发时并未确定一路到陕北的完整路线。讨论“北上抗日”的历史意义时，应同时交代不同时点的直接军事目标，避免把最终结果倒写成起点已有的完整计划。</p>
+<h3 id="stage-one--h6">5. 湘江：突围成功与巨大损失同时发生</h3>
+<p>国民党各派之间的矛盾曾给红军突破前几道封锁线带来机会；但到湘江一带，蒋介石已调集重兵。1934年11月下旬，红军先头部队控制渡江点，后续队伍行动迟缓，掩护部队不得不持续阻击。12月1日，中央机关和红军大部渡过湘江，部分后卫部队被截断。<a href="#sources--s03">S03</a></p>
+<p>红军突破了封锁，避免了主力被围歼；与此同时，损失极其严重。两个判断可以同时成立。</p>
+<p>常见表述为出发时8.6万余人，到渡过湘江后只剩3万余人。这是出发以来的累计兵力变化，不能用简单减法断言“湘江一役阵亡5万多人”。战斗减员与其他减员、不同统计时点需要分别处理。<a href="#sources--s14">S14</a></p>
+<p><strong>解释</strong>：巨大损失把指挥争论变成了关系队伍能否继续生存的问题。对原有方针的怀疑增长，也使一些原先支持该方针的领导人改变了判断。</p>
+<h3 id="stage-one--h7">6. 通道、黎平、猴场：转折怎样逐步发生</h3>
+<h4 id="stage-one--h8">通道：开始改变眼前行军方向</h4>
+<p>通行党史记载，1934年12月12日召开通道会议。毛泽东主张向敌军力量相对薄弱的贵州转兵，得到周恩来、张闻天、王稼祥等支持。对是否彻底放弃湘西计划，意见尚未完全统一。<a href="#sources--s04">S04</a></p>
+<p>该事件的一些具体细节依赖回忆材料。本知识库采用通行日期，不把电视剧中的逐句对话作为会议记录。</p>
+<h4 id="stage-one--h9">黎平：把方向调整变成正式决定</h4>
+<p>12月18日，中央政治局会议正式放弃原定湘西会合计划，决定向黔北前进，考虑在以遵义为中心的地区创建根据地，并安排总结第五次反“围剿”以来的教训。<a href="#sources--s04">S04</a></p>
+<h4 id="stage-one--h10">猴场：调整重大军事决策的程序</h4>
+<p>12月31日至1935年1月1日，会议重申向黔北发展的方向，要求重大作战方针及时间、地点选择向政治局报告。争论由“往哪里走”推进到了“重大决定怎样作出”。<a href="#sources--s04">S04</a></p>
+<p>红军随后渡过乌江，1月7日占领遵义，获得了召开会议和总结的条件。<a href="#sources--s01">S01</a></p>
+<h3 id="stage-one--h11">7. 遵义会议究竟改变了什么</h3>
+<p>1935年1月15日至17日，中央政治局扩大会议集中讨论军事和组织问题。博古的报告侧重客观原因；周恩来承认战略战术错误并承担责任；张闻天作批评军事错误的报告；毛泽东进一步分析，王稼祥等支持调整。<a href="#sources--s04">S04</a></p>
+<p>会议增选毛泽东为中央政治局常委，取消原有“三人团”，由朱德、周恩来继续负责军事指挥，周恩来承担党内委托的军事指挥最终决断责任。张闻天接替博古负总责、毛泽东进一步进入军事指挥核心等，是会后继续发展的过程。<a href="#sources--s15">S15</a></p>
+<p><strong>解释</strong>：遵义会议的重要性，在于推动了军事方针和领导结构的重大转折；它没有在三天内解决以后所有问题。把会议过程与其长期历史意义分开，有助于理解真实的决策变化。</p>
+<h3 id="stage-one--h12">复述练习</h3>
+<p>不用人物好坏评价，尝试用三分钟说明：敌军的变化如何增加困难；红军的应对为什么放大困难；湘江损失怎样推动组织纠错。</p>
+<p>关联阅读：<a href="#chishui">四渡赤水</a> · <a href="#facts">史实辨析</a> · <a href="#sources">来源目录</a> · <a href="#home">返回入口</a></p></section>
+<section class="chapter" id="stage-two" data-doc="stage-two" data-label="第二阶段" data-od-id="stage-two"><h2 id="stage-two--h1">第二阶段：从遵义到陕北</h2>
+<p><strong>核心结论：红军先通过机动作战摆脱一轮大包围，再跨越自然险阻和战略分歧，最终把移动中的生存转化为根据地上的生存。</strong></p>
+<p>时间范围：1935年1月至10月。提炼方法：按困难类型的变化组织主线，详细战役另见四渡赤水专题。</p>
+<h3 id="stage-two--h2">1. 会议后的领导调整仍在继续</h3>
+<p>遵义会议带来了重要变化，但军事指挥机构仍在调整。会后张闻天接替博古在中央负总的责任；3月形成毛泽东、周恩来、王稼祥组成的新的三人军事指挥小组。<a href="#sources--s01">S01</a><a href="#sources--s15">S15</a></p>
+<p>观察这些变化时，应把正式职务、实际指挥作用和后来形成的历史评价区分开。毛泽东作用增强是一个过程，其他领导人和指挥员也承担着具体职责。</p>
+<h3 id="stage-two--h3">2. 川黔滇机动：先争取生存空间</h3>
+<p>原先北渡长江的设想受阻后，红军一渡赤水转入川南并向扎西机动；再利用敌军部署变化，二渡赤水重返黔北，取得遵义战役胜利。敌军重新集中时，红军三渡、四渡赤水并转向南方。<a href="#sources--s09">S09</a><a href="#sources--s10">S10</a></p>
+<p><strong>解释</strong>：路线反复变化，对应的是敌情与机会的变化。决定性的指标是能否避免被优势兵力固定在一个地区，以及能否在有利条件下作战。</p>
+<p>详细展开：<a href="#chishui">四渡赤水：逐次还原决策</a>。</p>
+<h3 id="stage-two--h4">3. 贵阳、昆明、金沙江：把调敌变成渡江机会</h3>
+<p>南渡乌江后，红军威胁贵阳，促使国民党方面调动滇军增援；随后转向云南、逼近昆明，又影响云南方面的防务配置。红军转向北方，在5月渡过金沙江，摆脱这一轮围追堵截。<a href="#sources--s10">S10</a></p>
+<p><strong>解释</strong>：对方有必须保护的城市和交通节点。红军通过威胁这些目标，迫使对方重新分配兵力，为转移创造时间和空间。成功依赖敌情判断与快速执行，不能理解为敌人每一步都完全受控。</p>
+<p>金沙江是长江上游河段。改变渡江地点，说明原先某一条路线受阻后，仍可能通过更大范围的机动实现北上的战略意图。</p>
+<h3 id="stage-two--h5">4. 渡河、翻山：困难转向地形与供给</h3>
+<p>5月下旬，红军经大凉山地区，强渡大渡河、夺取泸定桥，继续北上；随后翻越夹金山。6月，与红四方面军在懋功地区会师。<a href="#sources--s01">S01</a></p>
+<p><strong>解释</strong>：江河使大队人马的通过集中于有限渡口和桥梁；高山又增加体力、保暖和医疗负担。军事上的“通过障碍”需要侦察、工程、后勤、组织纪律以及与当地居民的交往共同支持。</p>
+<p>电视剧可能把一个渡口、一次突击作为戏剧中心。学习时还要追问：后续主力怎样通过？伤员怎么办？补给从哪里来？本版不把未经专项核实的战斗细节或影视台词写成定论。</p>
+<h3 id="stage-two--h6">5. 会师之后：力量增加，战略方向仍要协商</h3>
+<p>红一、红四方面军会师后，如何选择新根据地、向哪里发展成为关键。两河口会议确立北上方向，但随后出现北上与南下的严重分歧；8月部队经历草地行军，9月中共中央率红一、红三军等部先行北上。<a href="#sources--s01">S01</a></p>
+<p><strong>解释</strong>：会师不自动等于所有决策问题解决。不同部队的经历、力量对比、对地理与敌情的判断，以及组织指挥关系都会影响行动。官方党史同时将张国焘后来另立“中央”等行为作为组织分裂问题讨论，不能把全部冲突压缩为普通路线争论。</p>
+<p>本版只建立脉络，不对存在史料争议的电报原文和人物心理作确定性复原。</p>
+<h3 id="stage-two--h7">6. 哈达铺、榜罗镇、吴起镇：确定落脚点</h3>
+<p>北上部队突破腊子口后，在哈达铺获得陕北根据地的重要信息；榜罗镇会议正式确定前往陕北。1935年10月19日，陕甘支队到达吴起镇，中央红军主力长征结束。<a href="#sources--s01">S01</a></p>
+<p>陕北和陕甘根据地的存在，来自当地红军和党组织此前的斗争。红二十五军也在1935年9月先期到达陕甘地区，与当地红军会合。这提醒我们：中央红军的落脚不是进入一块没有历史的空地。<a href="#sources--s01">S01</a></p>
+<p><strong>解释</strong>：摆脱追兵解决短期安全，根据地则为粮食、补充、组织恢复和后续政治军事活动提供依托。第二阶段的终点，因此不只是一次地理到达。</p>
+<h3 id="stage-two--h8">为什么摆脱困境仍会反复遇险</h3>
+<p>军事突围、后勤生存、内部团结和稳定落脚，是不同的问题。解决其中一个，不能自动解决其他问题。第二阶段的历史价值，正在于这支队伍在多种压力交替出现时仍能继续组织行动。</p>
+<p>复习：<a href="#review">问答与观剧笔记</a> · <a href="#facts">史实辨析</a> · <a href="#sources">来源目录</a> · <a href="#home">返回入口</a></p></section>
+<section class="chapter" id="stage-three" data-doc="stage-three" data-label="第三阶段" data-od-id="stage-three"><h2 id="stage-three--h1">第三阶段：从陕北立足到三大主力会师</h2>
+<p><strong>核心结论：1935年10月至1936年10月，红军要同时解决“在西北站住脚”“让各路主力重新会合”“打开抗日合作局面”三件事。会师是军事行动、组织协调与政治策略共同推进的结果。</strong></p>
+<p>这一阶段最容易被电视剧压缩成“到达陕北，休整，其他部队赶来，大会师”。实际过程远比这复杂：中央红军已经结束长征，红二、红四方面军却仍在艰难转移；西北根据地既提供依托，也面临新的进攻。第三阶段应当把几条同时发生的线索并在一起读。</p>
+<p>时间范围以1935年10月到1936年10月为主，结尾简要延伸至会师后的山城堡、西安事变和西路军，以说明胜利的意义与限度。文件编号沿用08，网页按第一、第二、第三阶段排列。</p>
+<h3 id="stage-three--h2">一、先辨清：1935年秋，几支红军分别在哪里？</h3>
+<ul>
+<li><strong>中央红军主力</strong>：1935年10月19日到达吴起镇，随后与陕甘根据地的红军会合，任务转为保卫、扩大根据地。</li>
+<li><strong>红二十五军与西北红军</strong>：红二十五军已于1935年9月到达陕甘地区，与当地红二十六、红二十七军合编为红十五军团。它们为中央红军提供了可以接上的军事和地方组织基础。</li>
+<li><strong>红四方面军</strong>：1935年夏与中央红军会合后发生北上、南下分歧，秋季主要部队再次南下，后来转向川西北。</li>
+<li><strong>红二、红六军团</strong>：1935年11月才从湖南桑植出发。1936年7月组建红二方面军，不能把这一番号提前套在它们全部的早期经历上。<a href="#sources--s01">S01</a><a href="#sources--s20">S20</a><a href="#sources--s25">S25</a></li>
+</ul>
+<p>这意味着：<strong>1935年中央红军的终点，正与另一些部队的新一轮出发相交。</strong>“红军到了陕北”这句话若不说明是哪一支，往往会把一年历史省掉。</p>
+<h3 id="stage-three--h3">二、陕北为什么能够接住中央红军？</h3>
+<h4 id="stage-three--h4">这里已有根据地，红军不是从零开始</h4>
+<p>陕甘根据地是刘志丹、谢子长等和当地军民长期斗争形成的。中央红军到达时，能够连接既有部队、地方党组织和群众工作网络。一个根据地的价值不仅是地图上的面积，还包括寻找粮食、安置伤员、传递消息、补充兵员和开展政治工作的条件。<a href="#sources--s01">S01</a><a href="#sources--s17">S17</a></p>
+<p>理解这一点，才能看到地方红军与普通群众的作用：中央红军带来了经验丰富的干部和部队，西北军民则提供了长期经营的基础。两者结合，才可能把“走到了这里”变成“能在这里继续发展”。后一句是对根据地作用的解释，不能理解成当地资源充裕、补给问题已经解决。</p>
+<h4 id="stage-three--h5">内部的错误也必须处理</h4>
+<p>1935年秋，陕北发生错误“肃反”，刘志丹、习仲勋等干部受到关押。中央到达后组织处理，释放被错误关押者。<a href="#sources--s17">S17</a></p>
+<p>这件事与军事生存直接相关。若熟悉本地的干部继续受到打击，地方工作和部队协作就会受损。因此“立足”不仅要挡住外部进攻，也需要修复内部关系。本章只交代这一基本事实及其意义，不用未经核查的对白和细节重建当时的审查过程。</p>
+<h3 id="stage-three--h6">三、直罗镇：为什么到了根据地，还要打一场硬仗？</h3>
+<p>1935年11月，中央红军与红十五军团会合，恢复红一方面军番号。国民党军仍向陕甘根据地推进。红军若只作休整，可能让对方压缩新获得的立足空间。<a href="#sources--s16">S16</a></p>
+<p>直罗镇战役通常以11月21日至26日为时间范围。红军集中兵力，首先围歼进入直罗镇地区的东北军第一〇九师，继而打击相关部队，取得重要胜利。<a href="#sources--s16">S16</a></p>
+<p><strong>怎样理解它的打法？</strong>不是沿根据地所有边界平均分兵，而是选择敌军推进中较突出的部分，争取在局部形成优势。整体处于劣势的一方，仍可以利用地形、集中兵力和对手部署上的间隙进行歼灭作战。</p>
+<p>它的意义有三个层次：减轻根据地眼前的军事压力；让不同来源的红军在共同作战中形成配合；证明西北可以成为继续发展的依托。这是“奠基西北”说法的军事背景。不能把它理解成国民党从此放弃进攻，或西北已经完全安全。</p>
+<h3 id="stage-three--h7">四、瓦窑堡会议：活下来之后，往什么方向发展？</h3>
+<p>1935年12月17日至25日，中央在瓦窑堡召开会议。背景包括日本侵略加深、华北危机、抗日救亡运动发展，以及共产国际七大统一战线政策的传达。会议提出建立广泛抗日民族统一战线的策略。<a href="#sources--s18">S18</a></p>
+<h4 id="stage-three--h8">它与遵义会议解决的重点不同</h4>
+<p>遵义会议首先处理迫切的军事指挥和组织问题。瓦窑堡会议进一步回答：在民族危机加深时，哪些政治和社会力量可能合作？怎样扩大抗日阵营？对民族资产阶级和其他中间力量，不能一概排除，要具体判断其参加抗日的可能。<a href="#sources--s18">S18</a></p>
+<p>用便于理解的话说：前一阶段更紧迫的是“这支部队怎样摆脱包围”；这一阶段还要回答“怎样形成能够影响全国局势的政治合作”。两者互相依赖，有军事实力才有谈判条件，有合作空间才可能减少军事孤立。</p>
+<h4 id="stage-three--h9">方针提出，不等于合作已经实现</h4>
+<p>瓦窑堡会议时仍带有抗日反蒋的政策表述。1936年间，通过政治接触和形势判断，策略继续调整；9月1日中央明确提出“逼蒋抗日”。因此不能把1935年底的会议、1936年的西安事变和1937年第二次国共合作正式形成压成同一件事。<a href="#sources--s18">S18</a><a href="#sources--s23">S23</a></p>
+<h3 id="stage-three--h10">五、东征与西征：为什么刚站住脚，又向外行动？</h3>
+<h4 id="stage-three--h11">东征：向山西寻找发展空间，随后调整行动</h4>
+<p>1936年2月20日，红一方面军主力东渡黄河，进入山西。行动有扩大武装和根据地、寻求抗日前进条件等目标，实际作战主要面对阎锡山部和增援的国民党军。5月上旬，红军回到黄河西岸；5月5日发表停战议和、一致抗日的通电。刘志丹在东征作战中牺牲。<a href="#sources--s19">S19</a><a href="#sources--s23">S23</a></p>
+<p>这段历史不能只用“出去打了胜仗，又回来了”概括。根据地狭小、资源受限时，向外行动可以争取新的生存条件；但敌方增援和围堵也会改变风险。判断一个行动，应分别看原定目标、实际成果与没有实现的部分。东征没有直接打通持续对日作战的通道，回师也是对现实压力的调整。</p>
+<h4 id="stage-three--h12">西征：扩大依托，也为会师创造接近条件</h4>
+<p>1936年5月中旬至7月底，红军组织西征，向陕甘宁交界地区发展，控制环县、定边、盐池等地，把新开辟区域与原有根据地连接起来。这使红一方面军更有条件接应从南方北上的红二、红四方面军。<a href="#sources--s21">S21</a></p>
+<p>把东征、西征放在一起看，重点并非“方向忽东忽西”。<strong>军事上的立足，往往需要主动改变周边条件。</strong>西征尤其把扩大根据地与主力会合联系起来：接应部队不能只在原地等待，也要向会合方向争取空间。</p>
+<p>注意区分：1936年夏的“西征战役”，与当年秋冬西渡黄河的“西路军”，不是同一个事件。<a href="#sources--s21">S21</a><a href="#sources--s25">S25</a></p>
+<h3 id="stage-three--h13">六、红四方面军为什么南下，又为什么重新北上？</h3>
+<p>1935年一、四方面军会合后的分歧，涉及向哪里发展、怎样取得给养和组织指挥等问题。张国焘坚持南下，并于10月另立“中央”，使战略争论升级为严重的组织分裂。不能把所有分歧都写成平等的路线讨论，也不能把红四方面军全体将士等同于张国焘个人。<a href="#sources--s20">S20</a></p>
+<p>南下途中，红四方面军并非没有打过胜仗，但未能形成稳定的战略出路，且付出很大伤亡。1936年国民党军增兵后，部队西撤到甘孜、炉霍一带，给养仍然困难。<strong>局部战斗获胜，并不自动说明整个战略方向可持续。</strong><a href="#sources--s20">S20</a></p>
+<p>与此同时，中央不断争取其北上；朱德、刘伯承等坚持维护团结，张浩也参与沟通，部队中要求与中央会合的意愿增强。1936年6月，张国焘取消另立的“中央”。后来红二、红四方面军共同北上，是军事处境、组织工作和多方推动共同作用的结果。<a href="#sources--s01">S01</a><a href="#sources--s20">S20</a></p>
+<p>这里需要避免一种倒推：因为后来北上成功，就假设当时所有人都清楚前路。地形、粮食、敌情和信息缺口仍然真实存在；解释最终决策，需要同时看到这些约束和组织问题。</p>
+<h3 id="stage-three--h14">七、红二方面军怎样走到甘孜？</h3>
+<p>红二、红六军团在湘鄂川黔地区面临新的“围剿”，1935年11月19日从桑植开始战略转移。任弼时、贺龙、关向应、萧克、王震等领导部队转战黔、滇，随后渡过金沙江，翻越雪山，向甘孜方向接近。<a href="#sources--s20">S20</a><a href="#sources--s26">S26</a></p>
+<p>这不是沿中央红军路线机械地再走一遍。出发时间不同，敌军部署和会合目标也不同；需要根据各自条件寻找道路。“都经过贵州、云南、雪山”，并不表示各部队共享同一条路线。</p>
+<p>1936年6月下旬至7月初，两军团陆续到达甘孜地区，与红四方面军会合。7月5日，红二方面军成立，贺龙任总指挥，任弼时任政治委员，红三十二军编入。资料中6月底接触、7月初会师和7月5日成立等日期，描述的对象不同，不能强行合成一个日期。<a href="#sources--s25">S25</a><a href="#sources--s26">S26</a></p>
+<p>甘孜会师的意义不仅是兵力集中。红二方面军领导人支持与中央会合，连同朱德、刘伯承等的努力，使共同北上成为能够执行的行动。红二方面军在这段历史中是主动参与协调的一方。<a href="#sources--s20">S20</a></p>
+<h3 id="stage-three--h15">八、从甘孜到会宁、将台堡：会师怎样真正实现？</h3>
+<h4 id="stage-three--h16">南边要走出来，北边也要接过去</h4>
+<p>1936年7月起，红二、红四方面军分路北上，再次面对高原、草地、缺粮和行军损耗。到达甘南后，还要通过作战获得休整和继续前进的空间。8月底起，红一方面军有关部队向南接应，使几支主力逐渐形成相互配合的态势。<a href="#sources--s22">S22</a></p>
+<p>“会师”听起来像在约定地点见面，实际至少需要四件事同时成立：共同的方向；能够保持的通信；可供部队通过的区域；能够支撑接近行动的粮食、休整与作战安排。少了其中一项，地图上相距不远也可能无法会合。这是对上述行动条件的归纳。</p>
+<h4 id="stage-three--h17">两个主要节点，不能压成一张合影</h4>
+<p><strong>1936年10月9日</strong>，红四方面军指挥部到达甘肃会宁，与红一方面军会合。<strong>10月22日</strong>，红二方面军指挥部到达将台堡，与红一方面军会合。至此三大主力会师，通常以此作为长征胜利结束的标志。将台堡今属宁夏西吉，当时属甘肃。<a href="#sources--s12">S12</a><a href="#sources--s25">S25</a></p>
+<p>前锋相遇、主要领导机关抵达、庆祝活动，可能各有日期。读到不同纪念日时，先看材料说的是哪一种事件。本章保留最常用的两个会师节点，不把所有部队理解为同一天在同一广场集结。</p>
+<h3 id="stage-three--h18">九、军事与政治两条线，怎样在这一年交织？</h3>
+<p>东北军曾参与进攻红军，又存在收复东北、抗日的诉求。杨虎城的第十七路军也成为中共争取的对象。1936年4月，周恩来与张学良在延安会谈；随着联系发展，西北出现局部合作条件，但这不代表国民党各部已经一致停战。<a href="#sources--s23">S23</a><a href="#sources--s24">S24</a></p>
+<p>把这一变化与直罗镇联系起来，可以看到军事与政治的不同作用：作战能力使红军得以生存；政治接触则可能使部分原来作战的对象转为可以协商的力量。不能把关系变化只归因于“打服了对方”，还必须考虑日本侵略、各方利益、抗日诉求与长期沟通。</p>
+<p>因此，第三阶段的转折不只发生在战场上。红军继续保持军事力量，同时努力扩大合作范围；其处境的改变既来自自身行动，也来自全国局势的变化。</p>
+<h3 id="stage-three--h19">十、会师之后，为什么还不能说已经安全？</h3>
+<h4 id="stage-three--h20">山城堡：会师后仍要面对进攻</h4>
+<p>1936年11月，红军在山城堡作战，打击国民党军的进攻。这个发生在会师之后的事件提醒我们：主力会合增强了协同行动的条件，却没有自动消除军事威胁。<a href="#sources--s27">S27</a></p>
+<h4 id="stage-three--h21">西安事变：打开新局面，不是会师的同义词</h4>
+<p>1936年12月，张学良、杨虎城发动西安事变。随后和平解决，成为国共关系与抗日合作的重要转折。它发生在会师之后，不能作为1936年10月会师时已经实现的政治成果。<a href="#sources--s24">S24</a></p>
+<h4 id="stage-three--h22">西路军：整体转折中仍有惨重失败</h4>
+<p>1936年10月下旬，红四方面军一部奉命西渡黄河，11月称西路军。部队进入河西走廊后处境极端困难，1937年3月遭到惨重失败。<a href="#sources--s25">S25</a></p>
+<p>西路军的任务变化、命令往返、补给困难与责任问题需要单独查阅电报和战史。本章不把复杂失败简化成一句归咎，也不因三大主力会师的总体意义而省略它。历史转折可以是真实的，转折之后的牺牲与挫折也同样真实。</p>
+<h3 id="stage-three--h23">十一、用七个节点串起这一阶段</h3>
+<ol>
+<li><strong>1935年10—11月</strong>：中央红军到陕北，与当地红军连接；处理错误“肃反”，开展共同作战。</li>
+<li><strong>1935年11月</strong>：直罗镇战役，巩固立足条件。</li>
+<li><strong>1935年12月</strong>：瓦窑堡会议，确立广泛抗日民族统一战线的策略。</li>
+<li><strong>1936年2—7月</strong>：东征、西征，寻找发展空间，扩大和连接根据地。</li>
+<li><strong>1936年6—7月</strong>：甘孜会师、红二方面军成立，二、四方面军共同北上。</li>
+<li><strong>1936年夏秋</strong>：南北接应与政治合作并行，为最后会师创造条件。</li>
+<li><strong>1936年10月</strong>：会宁、将台堡会师，三大主力完成战略会合。</li>
+</ol>
+<p>这些节点的出处见上述各节。复述时不要只背日期，试着说明每一步怎样为下一步创造条件，以及哪些问题仍然没有解决。</p>
+<h3 id="stage-three--h24">十二、怎样把第三阶段讲给别人听？</h3>
+<p>可以这样复述：中央红军到达陕北，只是结束了自身的长途转移。它要依靠既有根据地，与当地红军合作，打退进攻并扩大空间；同时，南方的红二、红四方面军经历艰难转战和组织协调，重新走向北方。几支主力相向接近，终于在1936年10月会合。在此期间，抗日统一战线政策和政治接触也逐步发展，为此后的局势变化创造条件。</p>
+<p><strong>第三阶段最重要的变化，是保存下来的力量逐步获得共同的依托、行动方向和更广的政治空间。</strong>这解释了长征胜利的意义，也保留了一个必要的边界：完成战略转移，不等于此后的道路已经没有风险。</p>
+<p>关联阅读：<a href="#overview">三阶段总览</a> · <a href="#stage-two">第二阶段</a> · <a href="#review">复习问答</a> · <a href="#sources">来源与维护</a> · <a href="#home">返回入口</a></p></section>
+<section class="chapter" id="chishui" data-doc="chishui" data-label="四渡赤水" data-od-id="chishui"><h2 id="chishui--h1">四渡赤水：逐次还原决策</h2>
+<p><strong>核心结论：红军反复改变行动方向，使敌军难以及时完成合围，并利用其部署变化争取局部战机和突围通道。</strong></p>
+<p>提炼方法：每次渡河都按“原先处境—采取行动—局势变化—理解边界”展开。四渡赤水是连续作战和机动过程，不能简单理解为四场渡河战斗。</p>
+<h3 id="chishui--h2">阅读前先校准尺度</h3>
+<p>四次渡河发生在1935年1月至3月。将南渡乌江、转战云南和渡金沙江纳入整体分析时，时间会延伸到5月。<a href="#sources--s09">S09</a><a href="#sources--s10">S10</a></p>
+<p>“三万左右红军与数十万追堵军周旋”描述整个战区力量悬殊，不表示双方全部人员在同一处直接交战；具体兵力数字应注明时点、范围和口径。本篇使用概数，不制作未经统一口径的兵力比例图。</p>
+<p>西渡、东渡是对主力行动方向的简化描述；赤水河蜿蜒，实际渡口不止一个。阅读页展示行动顺序，不是按比例绘制的战场地图。</p>
+<h3 id="chishui--h3">一渡：在受挫后保全机动能力</h3>
+<p>时间：1935年1月29日，主力向西渡河。</p>
+<p><strong>原先处境</strong>：红军计划向川南行动并寻找北渡长江的机会。1月28日土城战斗中，对川军力量的估计不足，未能迅速实现预定目标。<a href="#sources--s11">S11</a></p>
+<p><strong>采取行动</strong>：停止继续消耗，渡过赤水河进入川南；北渡长江仍受阻，随后向扎西地区机动。<a href="#sources--s09">S09</a></p>
+<p><strong>局势变化</strong>：部队离开眼前不利战场，保留继续选择路线和战机的可能；敌军跟随红军位置重新部署。</p>
+<p><strong>理解边界</strong>：后来的成功不能证明土城受挫是事先设计的。此处更能说明及时修正判断的价值。</p>
+<h3 id="chishui--h4">二渡：利用部署变化重返黔北</h3>
+<p>时间：1935年2月18日至21日，主力向东渡河。</p>
+<p><strong>原先处境</strong>：敌军向红军所在的川滇黔边区追集，黔北出现相对有利的作战条件。</p>
+<p><strong>采取行动</strong>：红军回师东进，经太平渡、二郎滩等渡口返回贵州，继而攻占桐梓、夺取娄山关、再占遵义，并打击增援之敌。<a href="#sources--s09">S09</a></p>
+<p><strong>局势变化</strong>：获得实际战果、缴获和士气恢复，使敌军原有合围部署落空。</p>
+<p><strong>军事解释</strong>：地点没有变，但兵力分布已经变化。原来走过的路可能成为新的机会；总体兵力弱的一方，也可能在局部集中优势。</p>
+<h3 id="chishui--h5">三渡：脱离新的压力并牵动敌军</h3>
+<p>时间：1935年3月16日至17日，从茅台附近再次西渡。</p>
+<p><strong>原先处境</strong>：遵义战役之后，敌军继续集中。红军寻找新战机，鲁班场作战等行动未能达到预期。<a href="#sources--s11">S11</a></p>
+<p><strong>采取行动</strong>：主力西渡进入川南，配合佯动，造成可能北渡长江的态势，促使敌军改变部署。<a href="#sources--s09">S09</a></p>
+<p><strong>局势变化</strong>：敌军向新的方向追堵，原先部署需要重新安排，为红军下一次行动创造时间差。</p>
+<p><strong>理解边界</strong>：战果叙述不能抹掉其间受挫和不确定性；也不能把随后发生的一切都说成此前已经精确预见。</p>
+<h3 id="chishui--h6">四渡：利用敌军调动中的间隙向南穿插</h3>
+<p>时间：1935年3月21日至22日，主力再次东渡。</p>
+<p><strong>原先处境</strong>：敌军正向川南追集，红军面临新的合围风险。</p>
+<p><strong>采取行动</strong>：主力迅速折返东渡，部分兵力承担牵制和迷惑任务，继而穿插向南，南渡乌江。<a href="#sources--s09">S09</a><a href="#sources--s10">S10</a></p>
+<p><strong>局势变化</strong>：敌军围绕此前判断进行的部署未能及时完成，红军获得向贵阳及云南方向继续机动的空间。</p>
+<p><strong>军事解释</strong>：传递命令、集合部队和山地行军都需要时间。红军以隐蔽、速度和方向变化，争取在敌人完成重新部署以前通过。</p>
+<h3 id="chishui--h7">延伸：贵阳—云南—金沙江</h3>
+<p>红军威胁贵阳，促使滇军东调；随后转向云南，逼近昆明，再转向北方，于5月渡过金沙江。<a href="#sources--s10">S10</a></p>
+<p><strong>解释</strong>：威胁对手重视的目标，可以影响其兵力安排。贵阳、昆明和金沙江需要放在连续行动中理解，才能看出四渡赤水怎样转化为战略突围。</p>
+<h3 id="chishui--h8">为什么这段指挥出色</h3>
+<ul>
+<li><strong>目标清楚</strong>：把保存主力、突破合围和寻找有利作战条件作为行动依据。</li>
+<li><strong>能够纠错</strong>：发现原先判断或作战条件不成立，就改变行动。</li>
+<li><strong>改变对手部署</strong>：通过真实行动与佯动，使敌军重新分配注意力和兵力。</li>
+<li><strong>利用时间差</strong>：在敌军接令、调动、部署尚未完成时穿插。</li>
+<li><strong>组织能够执行</strong>：侦察、通信、架桥、向导、掩护与战士行军能力共同支撑机动。</li>
+</ul>
+<p>这些是依据战史过程作出的解释，并非一套可以保证任何弱军获胜的公式。地形、敌情、补给、情报与偶然因素始终制约结果。</p>
+<h3 id="chishui--h9">把人的代价放回图上</h3>
+<p>地图上的一个箭头，可能意味着战士连夜走山路、伤员无法得到充分休息、掩护部队持续战斗。指挥层的灵活与部队承受的疲劳必须一起看；“巧妙”不等于轻松。</p>
+<h3 id="chishui--h10">观剧时只追踪三个问题</h3>
+<p>敌军主力在哪里？它判断红军要去哪里？红军实际准备去哪里？每次转向前后分别回答一次，就能理解动作的作用，而不只记住渡河次数。</p>
+<p>关联阅读：<a href="#stage-two">第二阶段</a> · <a href="#facts">史实辨析</a> · <a href="#sources">来源目录</a> · <a href="#home">返回入口</a></p></section>
+<section class="chapter" id="facts" data-doc="facts" data-label="史实辨析" data-od-id="facts"><h2 id="facts--h1">人物、术语与史实辨析</h2>
+<p><strong>核心结论：把不同时点、不同部队和不同证据层次分开，才能避免把复杂历史压缩成一个过于整齐的故事。</strong></p>
+<p>提炼方法：把容易混淆的知识拆成独立问答，记录可支持的表述及其边界。</p>
+<h3 id="facts--h2">人物位置会变化</h3>
+<ul>
+<li><strong>毛泽东</strong>：宁都会议后离开主要军事领导岗位；遵义会议增选为政治局常委，此后在军事指挥中的作用进一步增强。<a href="#sources--s07">S07</a><a href="#sources--s15">S15</a></li>
+<li><strong>博古</strong>：当时在中共中央负总的责任；遵义会议后由张闻天接替。<a href="#sources--s15">S15</a></li>
+<li><strong>李德</strong>：军事顾问，在第五次反“围剿”和长征初期具有很大的军事指挥影响；原“三人团”被取消。<a href="#sources--s06">S06</a><a href="#sources--s15">S15</a></li>
+<li><strong>周恩来</strong>：曾与朱德等指挥第四次反“围剿”；参与转移准备；遵义会议上承担责任并支持调整，会议后仍承担重要军事决断职责。<a href="#sources--s06">S06</a><a href="#sources--s08">S08</a><a href="#sources--s15">S15</a></li>
+<li><strong>张闻天、王稼祥</strong>：参与批评军事错误并支持调整。张闻天会后负中央总责，王稼祥进入新的军事指挥小组。<a href="#sources--s04">S04</a><a href="#sources--s15">S15</a></li>
+<li><strong>朱德</strong>：承担红军重要军事领导职责；一、四方面军会师后仍参与两军行动和组织协调。<a href="#sources--s01">S01</a></li>
+<li><strong>张国焘</strong>：红四方面军的重要领导人，1935年与中央在战略和组织问题上发生严重冲突。<a href="#sources--s01">S01</a></li>
+</ul>
+<p>不把“支持谁”作为人物的全部描述，也不根据电视剧的表情和台词推定真实心理。</p>
+<h3 id="facts--h3">六个容易误读的说法</h3>
+<h4 id="facts--h4">“毛泽东不指挥，所以第五次必然失败”</h4>
+<p>毛泽东被撤离主要军事领导岗位后，第四次反“围剿”仍然获胜。第五次的失败需要讨论敌方变化、资源条件和具体指挥方式，不能用单一人事变化代替全部原因。<a href="#sources--s07">S07</a><a href="#sources--s08">S08</a></p>
+<h4 id="facts--h5">“湘江一战阵亡五万多人”</h4>
+<p>8.6万余人与3万余人的比较是出发至渡过湘江后的兵力变化，不能直接当成单场战役阵亡统计。战役具体减员存在不同研究口径。<a href="#sources--s03">S03</a><a href="#sources--s14">S14</a></p>
+<h4 id="facts--h6">“遵义会议当场把所有最高职务交给毛泽东”</h4>
+<p>会议增选毛泽东为常委并改变军事领导，周恩来仍承担党内委托的最终军事决断职责；张闻天接替博古等变化发生在会后。历史评价应与具体组织程序区分。<a href="#sources--s15">S15</a></p>
+<h4 id="facts--h7">“四次渡河是一开始就完整设计好的”</h4>
+<p>土城等作战受挫、北渡长江受阻和敌军重新部署，都推动了计划调整。可以赞赏纠错和应变，同时保留当时的不确定性。<a href="#sources--s09">S09</a><a href="#sources--s11">S11</a></p>
+<h4 id="facts--h8">“四渡赤水就是消灭四十万敌军”</h4>
+<p>战区总兵力、直接交战兵力和歼俘数量是不同指标。主要战略成果是打破合围、保存主力并争取转移主动，不能把参加追堵的总兵力当作被消灭人数。<a href="#sources--s10">S10</a></p>
+<h4 id="facts--h9">“三大主力在1935年同一天、同一地点会师”</h4>
+<p>1935年10月是中央红军到达陕北。三大主力会师发生在1936年10月，涉及会宁、将台堡等不同地点。<a href="#sources--s01">S01</a><a href="#sources--s12">S12</a></p>
+<h3 id="facts--h10">术语用大白话解释</h3>
+<ul>
+<li><strong>战略转移</strong>：为继续生存和作战而改变主要活动地区，通常涉及部队、机关和补给的整体安排。</li>
+<li><strong>运动战</strong>：通过机动改变战场条件，在有利时集中攻击；包括行军、作战和脱离接触。</li>
+<li><strong>局部优势</strong>：总体人数较少，也可能在某一地点和时段集中更多有效兵力。</li>
+<li><strong>佯动</strong>：用有组织的行动影响对手判断，掩护主要意图；能否奏效需要战场条件支持。</li>
+<li><strong>根据地</strong>：能够开展政治组织、供给、动员和军事活动的地域基础，不等于军队短暂占领的一个城镇。</li>
+<li><strong>战略主动</strong>：在一定程度上争取行动选择，迫使对手回应；不表示完全控制局势。</li>
+</ul>
+<h3 id="facts--h11">材料之间也要分层</h3>
+<p>公开党史和军事史文章多为后来的研究、综合或纪念性叙述。即使刊登于官方站点，也不能自动当成1935年的原始记录。回忆录、当年命令电报、后来的整理与电视剧各自具有不同证据价值。</p>
+<p>尤其不要把来源中的形象化评价直接转换为可验证的细节，例如当事人“早已算准一切”或对方“完全不知所措”。</p>
+<p>关联阅读：<a href="#sources">来源与维护</a> · <a href="#review">复习问答</a> · <a href="#home">返回入口</a></p></section>
+<section class="chapter" id="review" data-doc="review" data-label="复习问答" data-od-id="review"><h2 id="review--h1">复习问答与观剧笔记</h2>
+<p><strong>核心结论：能说明当时的条件、选择与代价，比只记住事件名称更接近真正理解。</strong></p>
+<p>提炼方法：先闭卷复述，再看答案，再回正文检查遗漏。答案是学习提纲，不是唯一措辞。</p>
+<details>
+<summary>1. 第五次反“围剿”失败，为什么不能只归因于敌人人多？</summary>
+<p>敌军还改变了战略：碉堡推进与经济封锁压缩红军空间；红军自身的阵地消耗与指挥失误又放大困难。需要把客观压力和主观应对放在一起。见<a href="#stage-one">第一阶段</a>。</p>
+</details>
+<details>
+<summary>2. 为什么保卫根据地有道理，却仍可能导致错误决策？</summary>
+<p>土地关系群众、粮食和政权基础；但过度消耗主力，也会失去长期保卫能力。要根据火力、补给、敌情和时间权衡。见<a href="#stage-one">第一阶段</a>。</p>
+</details>
+<details>
+<summary>3. 湘江战役的8.6万与3万，能直接相减得出阵亡人数吗？</summary>
+<p>不能。这是从出发到渡江后的累计兵力变化，还涉及其他减员和统计时点，不能等同于单场战役阵亡。见<a href="#facts">史实辨析</a>。</p>
+</details>
+<details>
+<summary>4. 通道、黎平、猴场分别推动了什么？</summary>
+<p>通道推动转兵贵州的主张进入决策；黎平正式调整战略方向；猴场进一步规范重大军事决策向政治局报告。见<a href="#stage-one">第一阶段</a>。</p>
+</details>
+<details>
+<summary>5. 遵义会议结束后，军事领导为什么还要继续调整？</summary>
+<p>会议首先处理迫切的军事和组织问题；具体分工及新的指挥小组是在后续行动中继续形成的。见<a href="#stage-two">第二阶段</a>。</p>
+</details>
+<details>
+<summary>6. 一渡赤水怎样体现纠错？</summary>
+<p>土城作战未达到预期，继续消耗会增加危险。及时停止不利行动并转移，保存了后续机动能力。见<a href="#chishui">四渡赤水</a>。</p>
+</details>
+<details>
+<summary>7. 为什么二渡赤水走“回头路”仍有价值？</summary>
+<p>敌军向西追集后，黔北的兵力分布变了。相同地点在不同时刻有不同机会，红军利用变化集中作战。见<a href="#chishui">四渡赤水</a>。</p>
+</details>
+<details>
+<summary>8. 三渡、四渡之间怎样利用时间差？</summary>
+<p>三渡及佯动促使敌军向西调整；敌军尚未完成部署时，红军快速东返并南下。命令传递和山地行军需要时间。见<a href="#chishui">四渡赤水</a>。</p>
+</details>
+<details>
+<summary>9. 为什么要把贵阳、昆明和金沙江一起看？</summary>
+<p>威胁城市引起对手兵力调整，为转向云南和北渡金沙江创造条件。四次渡河与整个战略突围的时间范围不同。见<a href="#stage-two">第二阶段</a>。</p>
+</details>
+<details>
+<summary>10. 为什么一、四方面军会师后，困难没有自动解决？</summary>
+<p>力量增加后仍要决定战略方向、协调指挥，并解决地形与供给问题。后续还出现严重组织分歧。见<a href="#stage-two">第二阶段</a>。</p>
+</details>
+<details>
+<summary>11. 到达陕北与三大主力会师有什么区别？</summary>
+<p>中央红军1935年10月到达陕北；三大主力会师在1936年10月。各路红军的长征时间线并不相同。见<a href="#overview">三阶段总览</a>。</p>
+</details>
+<details>
+<summary>12. 怎样检验自己没有把电视剧当史料？</summary>
+<p>能给日期、行动和组织决定找到来源；把对话、心理和艺术加工另作记录；证据不够时明确写未核实。见<a href="#sources">来源与维护</a>。</p>
+</details>
+<details>
+<summary>13. 为什么中央红军到达陕北，还不等于长征全部结束？</summary>
+<p>各路红军起止时间不同。中央红军1935年秋到达陕北时，红四方面军仍在转战，红二、红六军团即将开始战略转移；三大主力到1936年10月才完成会合。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<details>
+<summary>14. 陕北根据地为什么能够帮助中央红军站住脚？</summary>
+<p>这里已有地方红军、党组织和群众工作基础。中央红军与当地力量结合，才能获得继续作战、供给和发展的条件；直罗镇战役又减轻了眼前的军事压力。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<details>
+<summary>15. 遵义会议与瓦窑堡会议解决的重点有什么不同？</summary>
+<p>遵义会议首先处理迫切的军事和组织问题；瓦窑堡会议重点讨论新形势下的政治策略，提出建立广泛抗日民族统一战线。提出策略不等于全国合作已实现。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<details>
+<summary>16. 东征、西征和西路军，是不是同一件事？</summary>
+<p>不是。1936年春东征进入山西；夏季西征向陕甘宁交界发展；会师后红四方面军一部西渡黄河，后来称西路军。三者时间、编制、任务不同。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<details>
+<summary>17. 红四方面军南下打过胜仗，为什么仍需改变方向？</summary>
+<p>局部战果不等于稳定的战略出路。南下造成很大损耗，后来敌军增兵、部队西撤，给养困难仍在；共同北上还依赖组织协调和多方推动。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<details>
+<summary>18. 会师为何需要红一方面军也主动行动？</summary>
+<p>几支主力之间存在敌军和补给障碍。西征扩大根据地，后续部队南下接应，与二、四方面军北上形成配合，才能把接近目标变成实际会合。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<details>
+<summary>19. 会宁、将台堡和甘孜三次会师怎样区分？</summary>
+<p>甘孜会师发生在1936年夏，连接后来组成红二方面军的部队与红四方面军；10月9日会宁会师连接红一、红四方面军；10月22日将台堡会师连接红一、红二方面军，完成三大主力会合。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<details>
+<summary>20. 为什么长征胜利与会师后的重大挫折可以同时成立？</summary>
+<p>会师完成主力战略会合、加强共同依托，但军事威胁和战略困难仍然存在。山城堡作战、西路军失败表明，不能用后来局势的转折抹去真实风险和牺牲。见<a href="#stage-three">第三阶段</a>。</p>
+</details>
+<h3 id="review--h2">每集观剧后记五句话</h3>
+<ol>
+<li>本集对应的历史事件与大致日期。</li>
+<li>当时有哪些军事、地形或供给限制。</li>
+<li>决策者有哪些选择，为什么采用其中一种。</li>
+<li>选择造成什么结果，普通人承担什么代价。</li>
+<li>哪个细节已有来源，哪个仍是剧情表达或待核查。</li>
+</ol>
+<h3 id="review--h3">下一轮学习</h3>
+<p>第三阶段的主线已补入专章。下一轮可分别深入红二方面军乌蒙山回旋、红四方面军南下的战役细节、西安事变谈判过程、西路军任务与电报变化；这些独立专题尚未完成。</p>
+<p>关联阅读：<a href="#overview">三阶段总览</a> · <a href="#sources">来源目录</a> · <a href="#home">返回入口</a></p></section>
+<section class="chapter" id="sources" data-doc="sources" data-label="来源与维护" data-od-id="sources"><h2 id="sources--h1">来源目录与知识库维护</h2>
+<p><strong>核心结论：每个重要判断应能返回具体材料，并保留材料性质、统计口径和解释边界。</strong></p>
+<p>本版依据本次学习对话及当时检索到的公开资料整理，日期为2026-11-01。链接列入目录表示曾被用于本次讨论，不保证今后持续可访问。</p>
+<h3 id="sources--h2">来源如何使用</h3>
+<p>正文的[S编号]对应下面条目。官方党史、军事史文章主要用于建立基本事实框架；其中的军事逻辑在正文标为解释。纪念性叙述与回顾文章仍属后出材料，不能自动等同于当年命令、电报或会议原始记录。</p>
+<p>本版来源主要来自官方党史与军事史叙述，尚未构成对国共双方档案、各类回忆录和不同学术观点的系统交叉研究。确切伤亡数字、争议电报和人物心理不在本版确定性结论范围内。</p>
+<h3 id="sources--h3">基本脉络与第一阶段</h3>
+<h4 id="sources--s01">S01｜遵义会议和红军长征的胜利</h4>
+<ul>
+<li><a href="https://www.miit.gov.cn/ztzl/rdzt/dsxxjyzl/xxzl/art/2021/art_a43d76bc5e694806889c07fc36ec6adc.html" target="_blank" rel="noopener noreferrer">工信部转载共产党员网资料</a></li>
+<li>用途：全程主线、组织变化、雪山草地、陕北落脚及其他红军部队。</li>
+<li>阅读记录：本次对话已读取全文。性质：后出的综合党史材料。</li>
+</ul>
+<h4 id="sources--s02">S02｜中央根据地第五次反“围剿”（1933年）</h4>
+<ul>
+<li><a href="https://www.81.mil.cn/2018byzt/2018-07/31/content_8100128.htm" target="_blank" rel="noopener noreferrer">中国军网</a></li>
+<li>用途：国民党军战略、经济封锁、战役起点及战区兵力概数。</li>
+<li>阅读记录：本次对话获得检索节选，全文抓取未成功；使用范围限已返回内容。</li>
+</ul>
+<h4 id="sources--s03">S03｜党史百问：湘江战役是一场什么样的战役？</h4>
+<ul>
+<li><a href="https://www.12371.cn/2022/04/11/ARTI1649666126550508.shtml" target="_blank" rel="noopener noreferrer">共产党员网</a></li>
+<li>用途：转移运输负担、渡江过程、掩护与累计兵力变化。</li>
+<li>阅读记录：已读取全文。性质：党史普及文章。</li>
+</ul>
+<h4 id="sources--s04">S04｜党的历史上生死攸关的转折点——纪念遵义会议召开90周年</h4>
+<ul>
+<li><a href="https://www.ccphistory.org.cn/shds/bydt/content/da642d9b-7cd4-4801-ad5c-01dd7bcc547c.html" target="_blank" rel="noopener noreferrer">中央党史和文献研究院文章，上海党史网转载</a></li>
+<li>用途：通道、黎平、猴场、遵义会议及后续组织调整。</li>
+<li>阅读记录：已读取全文。性质：回顾与历史评价；其中伤亡概述须结合S14区分口径。</li>
+</ul>
+<h4 id="sources--s05">S05｜第五次反“围剿”——广昌保卫战</h4>
+<ul>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_12380526" target="_blank" rel="noopener noreferrer">抚州红色资源通览，澎湃政务发布</a></li>
+<li>补充：<a href="https://dangshi.people.com.cn/n1/2016/0804/c85037-28611146.html" target="_blank" rel="noopener noreferrer">广昌之败，长征之始</a></li>
+<li>用途：广昌的重要性、阵地战和1934年4月的战役过程。</li>
+<li>阅读记录：已获得检索节选；不据此复原逐日全部战斗或精确伤亡。</li>
+</ul>
+<h4 id="sources--s06">S06｜参加长征的人员是如何确定的</h4>
+<ul>
+<li><a href="https://www.xinhuanet.com/politics/2016-09/08/c_129274324.htm" target="_blank" rel="noopener noreferrer">新华社</a></li>
+<li>用途：广昌失守后的转移筹划及原“三人团”分工。</li>
+<li>阅读记录：已获得相关检索节选。</li>
+</ul>
+<h4 id="sources--s07">S07｜1932：中国共产党抵制“左”倾教条主义的斗争</h4>
+<ul>
+<li><a href="https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202103/t20210329_382253.shtml" target="_blank" rel="noopener noreferrer">应急管理部转载资料</a></li>
+<li>用途：宁都会议和毛泽东军事领导岗位变化的背景。</li>
+<li>阅读记录：已获得相关检索节选。</li>
+</ul>
+<h4 id="sources--s08">S08｜论中央红军第四次反“围剿”斗争</h4>
+<ul>
+<li><a href="https://www.ccphistory.org.cn/shds/dsxx/content/3cdb9f6c-bf91-498c-a955-d86a4d8479ee.html" target="_blank" rel="noopener noreferrer">上海党史网</a></li>
+<li>用途：周恩来、朱德等指挥第四次反“围剿”，防止单因归因。</li>
+<li>阅读记录：已获得相关检索节选。</li>
+</ul>
+<h3 id="sources--h12">四渡赤水与后续</h3>
+<h4 id="sources--s09">S09｜四渡赤水：出奇制胜的典范</h4>
+<ul>
+<li><a href="http://dangshi.people.com.cn/n1/2021/1230/c436975-32320400.html" target="_blank" rel="noopener noreferrer">解放军报文章，人民网转载</a></li>
+<li>用途：四次渡河日期、各次行动与敌军部署变化。</li>
+<li>阅读记录：已直接读取全文。性质：战史分析。</li>
+</ul>
+<h4 id="sources--s10">S10｜四渡赤水：高超指挥艺术的生动体现</h4>
+<ul>
+<li><a href="http://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4849498.html" target="_blank" rel="noopener noreferrer">国防部，来源解放军报</a></li>
+<li>用途：把赤水、乌江、贵阳、昆明和金沙江连成完整机动过程。</li>
+<li>阅读记录：已直接读取全文。该文的战役范围延伸至1935年5月9日，不能与四次渡河的起止时间混用。</li>
+</ul>
+<h4 id="sources--s11">S11｜四渡赤水，神来之笔</h4>
+<ul>
+<li><a href="http://cpc.people.com.cn/n1/2026/0903/c443712-40791573.html" target="_blank" rel="noopener noreferrer">解放军报文章，人民网转载</a></li>
+<li>用途：土城、扎西整编、鲁班场等补充情节。</li>
+<li>阅读记录：已直接读取全文。性质：纪念性战史叙述；本知识库未采用其戏剧化心理描写、绝对化措辞和未经交叉核验的细部数字。</li>
+</ul>
+<h4 id="sources--s12">S12｜为什么说三大主力红军会师宣告了长征胜利结束？</h4>
+<ul>
+<li><a href="https://www.12371.cn/2012/10/19/ARTI1350595776756879.shtml" target="_blank" rel="noopener noreferrer">共产党员网转载光明日报</a></li>
+<li>用途：1936年10月会宁、将台堡会师节点。</li>
+<li>阅读记录：已读取全文；本版只使用会师结果与日期，不以该文概述替代各部队完整路线研究。</li>
+</ul>
+<h4 id="sources--s13">S13｜三大主力红军胜利会师，结束了具有伟大历史意义的长征</h4>
+<ul>
+<li><a href="https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/16260741.html" target="_blank" rel="noopener noreferrer">国防部</a></li>
+<li>用途：会师前的军事背景及抗日民族统一战线政策。</li>
+<li>阅读记录：已获得检索节选，全文补查未成功。</li>
+</ul>
+<h3 id="sources--h18">辨析材料</h3>
+<h4 id="sources--s14">S14｜湘江战役的损失人数探析</h4>
+<ul>
+<li><a href="https://m.fx361.com/news/2020/1014/7096300.html" target="_blank" rel="noopener noreferrer">《党史文苑》2020年第9期文章，参考网转载</a></li>
+<li>作者：孙伟、汤七云。</li>
+<li>用途：区分累计减员、战役减员与阵亡，理解不同统计口径。</li>
+<li>阅读记录：已获得相关节选；未据此选择一个唯一精确伤亡数字。</li>
+</ul>
+<h4 id="sources--s15">S15｜遵义会议的组织调整</h4>
+<ul>
+<li><a href="https://www.dswxyjy.org.cn/n1/2019/0228/c423726-30936664.html" target="_blank" rel="noopener noreferrer">周恩来在长征中担起了一系列重大事件的关键性角色</a></li>
+<li><a href="https://dangshi.people.com.cn/n/2015/0120/c85037-26414660.html" target="_blank" rel="noopener noreferrer">遵义会议后张闻天究竟担任什么职务</a></li>
+<li>用途：区分会议决定、会后分工和职务称谓。与已阅读全文的S01、S04互相参照。</li>
+<li>阅读记录：已获得相关检索节选。</li>
+</ul>
+<h3 id="sources--h21">第三阶段补充材料</h3>
+<h4 id="sources--s16">S16｜党中央在西北建立革命根据地的奠基礼</h4>
+<ul>
+<li><a href="https://dangshi.people.com.cn/n1/2022/0117/c436975-32332657.html" target="_blank" rel="noopener noreferrer">学习时报，人民网转载</a></li>
+<li>用途：红一方面军番号恢复、共同作战、直罗镇战役时间与意义。</li>
+<li>阅读记录：已读取检索返回的长节选，直接打开超时；战役主要行动以<a href="https://www.cac.gov.cn/2016-08/22/c_1119432539.htm" target="_blank" rel="noopener noreferrer">中央网信办转载资料</a>交叉核对。未采用精确伤亡数字。</li>
+</ul>
+<h4 id="sources--s17">S17｜初到陕北，进驻瓦窑堡、保安</h4>
+<ul>
+<li><a href="https://news.12371.cn/2015/04/14/ARTI1428979044992134.shtml" target="_blank" rel="noopener noreferrer">共产党员网《延安十三年》</a></li>
+<li>用途：当地根据地背景、处理错误“肃反”、释放被关押干部及中央驻地变化。</li>
+<li>阅读记录：已直接读取相关正文。该文若干战斗起止写法较简略，本版未以它单独确定直罗镇完整战役日期。</li>
+</ul>
+<h4 id="sources--s18">S18｜抗战文物里的故事：争取到抗日战线中来</h4>
+<ul>
+<li><a href="https://www.12371.cn/2025/06/11/ARTI1749620024360371.shtml" target="_blank" rel="noopener noreferrer">共产党员网转载中国组织人事报，作者王杨</a></li>
+<li>用途：瓦窑堡会议的背景、日期、政策重点和与遵义会议的区别。</li>
+<li>阅读记录：已直接读取全文；只采用会议与政策主线，未照录戏剧化对话。</li>
+</ul>
+<h4 id="sources--s19">S19｜红军东征：揭开全国抗日救国之序幕</h4>
+<ul>
+<li><a href="https://www.81.mil.cn/js_208592/jdt_208593/16469478.html" target="_blank" rel="noopener noreferrer">中国军网</a></li>
+<li>用途：东征时间范围和行动目标。</li>
+<li>阅读记录：已获取检索节选，直接打开超时；回师、主要作战对象与刘志丹牺牲以S23交叉核对。</li>
+</ul>
+<h4 id="sources--s20">S20｜红二、红四方面军北上</h4>
+<ul>
+<li><a href="https://www.dswxyjy.org.cn/BIG5/n/2013/1127/c244520-23669992.html" target="_blank" rel="noopener noreferrer">中央党史和文献研究院</a></li>
+<li>用途：红四方面军南下、西撤、组织分裂问题及共同北上的过程。</li>
+<li>阅读记录：已直接读取相关正文。性质：官方回顾性党史叙述；本版省略未经独立核实的细部兵力数字，不把个人决策等同于全体将士。</li>
+</ul>
+<h4 id="sources--s21">S21｜党史上的今天：1936年5月18日</h4>
+<ul>
+<li><a href="https://www.forestry.gov.cn/c/www/dszl/624795.jhtml" target="_blank" rel="noopener noreferrer">国家林草局转载党史学习教育官网</a></li>
+<li>用途：西征命令、5月19日至7月27日作战及其与会师的关系。</li>
+<li>阅读记录：已直接读取全文。区分发布命令日与行动起日；正文采用5月中旬至7月底的概括。</li>
+</ul>
+<h4 id="sources--s22">S22｜红军第二、四方面军北上甘南与三大主力会合</h4>
+<ul>
+<li><a href="https://www.dswxyjy.org.cn/n/2013/0319/c244514-20835482.html" target="_blank" rel="noopener noreferrer">中央党史和文献研究院</a></li>
+<li>用途：草地行军、甘南作战、红一方面军南下接应。</li>
+<li>阅读记录：已直接读取全文；正文归纳为南北相向行动，没有把各部队写成同时通过同一路线。</li>
+</ul>
+<h4 id="sources--s23">S23｜中国共产党大事记：1936年</h4>
+<ul>
+<li><a href="https://cpc.people.com.cn/GB/64162/64164/4415984.html" target="_blank" rel="noopener noreferrer">中国共产党新闻网资料中心</a></li>
+<li>用途：东征回师、周恩来与张学良会谈、9月逼蒋抗日方针的时间核对。</li>
+<li>阅读记录：已直接读取相关条目；用于时间线交叉核对，不代替原始会议和电报文献。</li>
+</ul>
+<h4 id="sources--s24">S24｜1936：合作抗战开新局</h4>
+<ul>
+<li><a href="https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202103/t20210329_382217.shtml" target="_blank" rel="noopener noreferrer">应急管理部转载学习时报</a></li>
+<li>用途：东北军、第十七路军与中共的政治接触，以及西安事变和平解决的后续背景。</li>
+<li>阅读记录：已直接读取相关正文。本文聚焦政治接触，不采用其人物心理和文学化场景作为确定事实。</li>
+</ul>
+<h4 id="sources--s25">S25｜中国共产党一百年大事记</h4>
+<ul>
+<li><a href="https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html" target="_blank" rel="noopener noreferrer">中央纪委国家监委网站</a></li>
+<li>用途：红二方面军成立、两处会师节点、西路军后续时间线。</li>
+<li>阅读记录：已取得相关检索节选，直接打开发生重定向错误。与S01、S12、S24互相核对；不据此判断西路军复杂责任问题。</li>
+</ul>
+<h4 id="sources--s26">S26｜甘孜会师，团结意义重大</h4>
+<ul>
+<li><a href="https://www.dswxyjy.org.cn/BIG5/n1/2026/1021/c244516-40818624.html" target="_blank" rel="noopener noreferrer">中央党史和文献研究院</a></li>
+<li>用途：红二、红六军团转移及甘孜地区分批会合。</li>
+<li>阅读记录：已读取检索返回的长节选；用于说明先头接触、会师活动与方面军成立是不同节点，基本主线与S20、S25交叉核对。</li>
+</ul>
+<h4 id="sources--s27">S27｜山城堡战斗</h4>
+<ul>
+<li><a href="https://www.81.mil.cn/2021zt/2021-02/03/content_9987551.htm" target="_blank" rel="noopener noreferrer">中国军网</a></li>
+<li>用途：说明1936年10月会师之后仍有重大作战。</li>
+<li>阅读记录：已获得相关检索节选，直接打开超时。本版只采用11月战斗的存在与意义，未照录其绝对化评价和兵力数字。</li>
+</ul>
+<h3 id="sources--h34">如何扩展这套知识库</h3>
+<ol>
+<li>新材料先记录作者、出处、日期、材料类型和具体支持的论点。</li>
+<li>新增事实写入对应正文，保留[S编号]；新增解释明确标注其推理性质。</li>
+<li>有争议时写清双方说法和证据缺口，不用更有戏剧性的版本填补空白。</li>
+<li>修改正文后执行专题内的 <code>python tools/build_reader.py</code>，重新生成离线页。</li>
+<li>更新专题入口和总索引，再检查链接、搜索、问答及手机宽度下的排版。</li>
+</ol>
+<p>生成器只使用Python标准库。生成后的 <code>index.html</code> 包含全部正文与样式，无需安装依赖或连接网络即可阅读。外部来源链接仍需网络；GitHub不自动把仓库中的HTML文件发布成网站。</p>
+<h3 id="sources--h35">阅读页的视觉参考与维护</h3>
+<p>以下网站仅作为信息组织与视觉设计参考，不是本知识库的历史证据来源：</p>
+<ul>
+<li><a href="https://histography.io/" target="_blank" rel="noopener noreferrer">Histography</a>：参考时间节点帮助读者建立全局认识的方式。</li>
+<li><a href="https://pudding.cool/2025/10/walk/" target="_blank" rel="noopener noreferrer">The Pudding · Walkachusetts</a>：参考图形、路线与分段叙述相结合的方式。</li>
+<li><a href="https://www.metmuseum.org/essays/timeline-of-art-history" target="_blank" rel="noopener noreferrer">The Met · Heilbrunn Timeline of Art History</a>：参考专题文章与时间脉络并行的知识组织方式。</li>
+</ul>
+<p>本页使用原创内联SVG、深色专题封面、米白正文和朱砂色行动标记，没有复制参考网站的图片或代码。两幅示意图均不代表真实地理路线；四渡赤水互动说明从对应Markdown章节生成，避免维护两份正文。</p>
+<p>视觉和交互在 <code>tools/reader.template.html</code> 中修改，正文在Markdown中修改；两者更新后均执行 <code>python tools/build_reader.py</code>。生成的HTML仍为单文件离线阅读页，保留全文搜索、来源跳转、复习问答和全书打印。</p>
+<h3 id="sources--h36">本版内容边界</h3>
+<p>保留原对话的三阶段框架，三个阶段均已补充详细解释，四渡赤水单设专题。第三阶段沿陕北立足、各路主力北上和政治合作三条线展开；会师后的山城堡、西安事变、西路军仅作衔接，不替代独立专题研究。全书避免将结果写成预先确定的计划，并保留材料局限。</p>
+<p>关联阅读：<a href="#facts">史实辨析</a> · <a href="#home">返回入口</a></p></section>
+    <div class="chapter-end" id="chapter-end"><button type="button" id="previous-chapter">← 上一章</button><button type="button" id="next-chapter">下一章 →</button></div>
+  </main>
+</div>
+<footer><strong>长征 · 学习档案</strong><span>作者：张力 · AI 辅助整理 / 编写时间：2026-11-01</span><span>史实有出处 · 解释有边界 · 可离线阅读</span></footer>
+<script>
+'use strict';
+const steps=[{"label": "一渡：在受挫后保全机动能力", "body": "<p>时间：1935年1月29日，主力向西渡河。<\/p>\n<p><strong>原先处境<\/strong>：红军计划向川南行动并寻找北渡长江的机会。1月28日土城战斗中，对川军力量的估计不足，未能迅速实现预定目标。<a href=\"#sources--s11\">S11<\/a><\/p>\n<p><strong>采取行动<\/strong>：停止继续消耗，渡过赤水河进入川南；北渡长江仍受阻，随后向扎西地区机动。<a href=\"#sources--s09\">S09<\/a><\/p>\n<p><strong>局势变化<\/strong>：部队离开眼前不利战场，保留继续选择路线和战机的可能；敌军跟随红军位置重新部署。<\/p>\n<p><strong>理解边界<\/strong>：后来的成功不能证明土城受挫是事先设计的。此处更能说明及时修正判断的价值。<\/p>"}, {"label": "二渡：利用部署变化重返黔北", "body": "<p>时间：1935年2月18日至21日，主力向东渡河。<\/p>\n<p><strong>原先处境<\/strong>：敌军向红军所在的川滇黔边区追集，黔北出现相对有利的作战条件。<\/p>\n<p><strong>采取行动<\/strong>：红军回师东进，经太平渡、二郎滩等渡口返回贵州，继而攻占桐梓、夺取娄山关、再占遵义，并打击增援之敌。<a href=\"#sources--s09\">S09<\/a><\/p>\n<p><strong>局势变化<\/strong>：获得实际战果、缴获和士气恢复，使敌军原有合围部署落空。<\/p>\n<p><strong>军事解释<\/strong>：地点没有变，但兵力分布已经变化。原来走过的路可能成为新的机会；总体兵力弱的一方，也可能在局部集中优势。<\/p>"}, {"label": "三渡：脱离新的压力并牵动敌军", "body": "<p>时间：1935年3月16日至17日，从茅台附近再次西渡。<\/p>\n<p><strong>原先处境<\/strong>：遵义战役之后，敌军继续集中。红军寻找新战机，鲁班场作战等行动未能达到预期。<a href=\"#sources--s11\">S11<\/a><\/p>\n<p><strong>采取行动<\/strong>：主力西渡进入川南，配合佯动，造成可能北渡长江的态势，促使敌军改变部署。<a href=\"#sources--s09\">S09<\/a><\/p>\n<p><strong>局势变化<\/strong>：敌军向新的方向追堵，原先部署需要重新安排，为红军下一次行动创造时间差。<\/p>\n<p><strong>理解边界<\/strong>：战果叙述不能抹掉其间受挫和不确定性；也不能把随后发生的一切都说成此前已经精确预见。<\/p>"}, {"label": "四渡：利用敌军调动中的间隙向南穿插", "body": "<p>时间：1935年3月21日至22日，主力再次东渡。<\/p>\n<p><strong>原先处境<\/strong>：敌军正向川南追集，红军面临新的合围风险。<\/p>\n<p><strong>采取行动<\/strong>：主力迅速折返东渡，部分兵力承担牵制和迷惑任务，继而穿插向南，南渡乌江。<a href=\"#sources--s09\">S09<\/a><a href=\"#sources--s10\">S10<\/a><\/p>\n<p><strong>局势变化<\/strong>：敌军围绕此前判断进行的部署未能及时完成，红军获得向贵阳及云南方向继续机动的空间。<\/p>\n<p><strong>军事解释<\/strong>：传递命令、集合部队和山地行军都需要时间。红军以隐蔽、速度和方向变化，争取在敌人完成重新部署以前通过。<\/p>"}];
+const chapters=[...document.querySelectorAll('.chapter')];
+const search=document.getElementById('search'),results=document.getElementById('results'),live=document.getElementById('live'),lab=document.getElementById('lab');
+const hero=document.getElementById('hero'),phaseRoad=document.getElementById('phase-road'),homeFeature=document.getElementById('home-feature');
+const sidebar=document.querySelector('.sidebar'),navToggle=document.getElementById('nav-toggle');
+let activeStep=0,activeChapter='home';
+const reduceMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+function closeNav(){sidebar.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+function showStep(i){
+  activeStep=Math.max(0,Math.min(steps.length-1,i));
+  document.getElementById('step-count').textContent=String(activeStep+1).padStart(2,'0');
+  document.getElementById('step-title').textContent=steps[activeStep].label;
+  document.getElementById('step-body').innerHTML=steps[activeStep].body;
+  document.querySelectorAll('[data-step]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.step)===activeStep)));
+  document.querySelectorAll('[data-cross]').forEach(g=>{const active=Number(g.dataset.cross)===activeStep;g.querySelectorAll('path,circle,text').forEach(el=>el.classList.toggle('active',active));const p=g.querySelector('path');if(active)p.setAttribute('marker-end','url(#cross-arrow)');else p.removeAttribute('marker-end');});
+  document.getElementById('prev').disabled=activeStep===0;document.getElementById('next').disabled=activeStep===steps.length-1;
+  document.getElementById('cross-desc').textContent=`当前选择${steps[activeStep].label}。自上而下按时间排列，高亮线条表示简化行动方向，不表示真实地理位置。`;
+}
+function showChapter(id,anchor,focus=false){
+  const chapter=document.getElementById(id);if(!chapter||!chapter.matches('.chapter'))return;
+  activeChapter=id;search.value='';results.hidden=true;lab.hidden=id!=='chishui';
+  hero.hidden=id!=='home';phaseRoad.hidden=id!=='home';homeFeature.hidden=id!=='home';
+  document.getElementById('chapter-end').hidden=false;
+  chapters.forEach(c=>c.hidden=c!==chapter);
+  document.querySelectorAll('[data-nav]').forEach(a=>a.dataset.nav===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.title=chapter.dataset.label+' · 长征历史学习档案';
+  document.getElementById('mobile-label').textContent='阅读目录 / '+chapter.dataset.label;
+  document.getElementById('reading-label').textContent='FIELD NOTES / '+chapter.dataset.label;
+  const index=chapters.indexOf(chapter);
+  const previous=document.getElementById('previous-chapter'),next=document.getElementById('next-chapter');
+  previous.disabled=index===0;previous.textContent=index?'← '+chapters[index-1].dataset.label:'已是阅读入口';
+  next.disabled=index===chapters.length-1;next.textContent=index<chapters.length-1?chapters[index+1].dataset.label+' →':'已到最后一章';
+  live.textContent='正在阅读：'+chapter.dataset.label;closeNav();
+  if(focus){
+    const target=anchor&&anchor!==id?document.getElementById(anchor):(id==='home'?hero:id==='chishui'?lab:chapter);
+    const details=target.closest('details');if(details)details.open=true;
+    target.setAttribute('tabindex','-1');target.focus({preventScroll:true});
+    const offset=innerWidth<=480?20:100;
+    window.scrollTo({top:Math.max(0,target.getBoundingClientRect().top+scrollY-offset),behavior:reduceMotion()?'auto':'smooth'});
+  }
+}
+function route(focus=false){
+  let target;try{target=decodeURIComponent(location.hash.slice(1))||'home';}catch{target='home';}
+  const el=document.getElementById(target),chapter=el&&(el.matches('.chapter')?el:el.closest('.chapter'));
+  showChapter(chapter?chapter.id:'home',chapter?target:null,focus);
+}
+const searchRecords=[];
+chapters.forEach(c=>c.querySelectorAll('p,li,summary,h2,h3,h4').forEach((el,i)=>{const text=el.textContent.trim();if(!text)return;if(!el.id)el.id=c.id+'--text'+i;searchRecords.push({chapter:c.id,label:c.dataset.label,id:el.id,text});}));
+function highlighted(text,q){
+  const f=document.createDocumentFragment();let pos=0;const lower=text.toLocaleLowerCase(),needle=q.toLocaleLowerCase();
+  for(let i=lower.indexOf(needle);i!==-1;i=lower.indexOf(needle,pos)){f.append(document.createTextNode(text.slice(pos,i)));const m=document.createElement('mark');m.textContent=text.slice(i,i+q.length);f.append(m);pos=i+q.length;}
+  f.append(document.createTextNode(text.slice(pos)));return f;
+}
+function runSearch(){
+  const q=search.value.trim();if(!q){route(false);return;}
+  const firstSearch=results.hidden;
+  chapters.forEach(c=>c.hidden=true);lab.hidden=true;hero.hidden=true;phaseRoad.hidden=true;homeFeature.hidden=true;document.getElementById('chapter-end').hidden=true;
+  results.hidden=false;results.replaceChildren();document.getElementById('reading-label').textContent='SEARCH / 全文检索';
+  document.querySelectorAll('[data-nav]').forEach(a=>a.removeAttribute('aria-current'));
+  const hits=searchRecords.filter(r=>r.text.toLocaleLowerCase().includes(q.toLocaleLowerCase()));
+  const h=document.createElement('h2');h.textContent='从一个问题，找到线索。';results.append(h);
+  const meta=document.createElement('p');meta.className='search-meta';meta.textContent=hits.length?`找到 ${hits.length} 处匹配${hits.length>60?'，显示前60处':''}`:'没有匹配内容，可以换一个人物、地名或事件名称。';results.append(meta);live.textContent=meta.textContent;
+  hits.slice(0,60).forEach(r=>{const a=document.createElement('a');a.className='result';a.href='#'+r.id;const title=document.createElement('strong');title.textContent=r.label;const p=document.createElement('p');const at=r.text.toLocaleLowerCase().indexOf(q.toLocaleLowerCase()),start=Math.max(0,at-50);const excerpt=(start?'…':'')+r.text.slice(start,start+180)+(r.text.length>start+180?'…':'');p.append(highlighted(excerpt,q));a.append(title,p);results.append(a);});
+  if(firstSearch)window.scrollTo({top:0,behavior:'instant'});
+}
+document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>showStep(Number(b.dataset.step))));
+document.getElementById('prev').addEventListener('click',()=>showStep(activeStep-1));document.getElementById('next').addEventListener('click',()=>showStep(activeStep+1));
+search.addEventListener('input',runSearch);document.getElementById('clear').addEventListener('click',()=>{search.value='';route(false);search.focus();});
+navToggle.addEventListener('click',()=>{const expanded=sidebar.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(expanded));});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.classList.contains('skip'))return;e.preventDefault();if(location.hash===a.getAttribute('href'))route(true);else location.hash=a.getAttribute('href');});
+window.addEventListener('hashchange',()=>route(true));
+document.getElementById('previous-chapter').addEventListener('click',()=>{const i=chapters.findIndex(c=>c.id===activeChapter);if(i>0)location.hash=chapters[i-1].id;});
+document.getElementById('next-chapter').addEventListener('click',()=>{const i=chapters.findIndex(c=>c.id===activeChapter);if(i<chapters.length-1)location.hash=chapters[i+1].id;});
+let printedDetails=[];
+window.addEventListener('beforeprint',()=>{printedDetails=[...document.querySelectorAll('.chapter details')].filter(d=>!d.open);printedDetails.forEach(d=>d.open=true);});
+window.addEventListener('afterprint',()=>printedDetails.forEach(d=>d.open=false));document.getElementById('print').addEventListener('click',()=>window.print());
+showStep(0);route(false);
+</script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="张力">
+<meta name="description" content="长征历史学习档案：三阶段导读、四渡赤水交互讲解、史实辨析与复习问答。">
+<link rel="icon" href="data:,">
+<title>长征 · 历史学习档案</title>
+<style>
+:root {
+  --bg:#f1eee5; --surface:#fbf9f1; --fg:#202c29;
+  --muted:#626961; --border:#d3d4c7; --accent:#a3442f;
+  --font-display:"Noto Serif SC","Source Han Serif SC","SimSun",serif;
+  --font-body:"Microsoft YaHei","PingFang SC",sans-serif;
+  --font-mono:Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.95 var(--font-body)}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.45;text-wrap:balance}
+p,li{text-wrap:pretty}a{color:inherit;text-underline-offset:5px;overflow-wrap:anywhere}
+a:hover{color:var(--accent)}button,input{font:inherit}button{cursor:pointer}
+button,a,input,summary{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+button:disabled{cursor:default;opacity:.35}svg{display:block;max-width:100%}
+.num,.eyebrow{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.skip{position:fixed;top:-100px;left:16px;background:var(--surface);padding:12px;z-index:50}.skip:focus{top:10px}
+.topbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:1440px;margin:auto;min-height:76px;padding:12px 48px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;white-space:nowrap}
+.brand-seal{display:grid;place-items:center;width:36px;height:40px;border:1px solid var(--accent);font:25px var(--font-display);color:var(--accent)}
+.brand strong{display:block;font:17px var(--font-display);letter-spacing:2px}.brand small{display:block;font:9px var(--font-mono);letter-spacing:2px;margin-top:6px;color:var(--muted)}
+.top-links{display:flex;gap:24px;margin-left:auto}.top-links a{font-size:13px;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.searchbox{display:flex;align-items:center;background:var(--surface);border:1px solid var(--border);width:245px}
+.searchbox input{border:0;min-width:0;width:100%;background:transparent;color:var(--fg);padding:10px 12px;font-size:13px}
+.searchbox button{background:transparent;border:0;color:var(--muted);width:40px;min-height:44px}
+.print-btn{border:0;background:transparent;color:var(--fg);min-height:44px;font-size:13px;padding:4px 8px;white-space:nowrap}
+.print-btn:hover{color:var(--accent)}
+.hero{background:var(--fg);color:var(--bg);position:relative;overflow:hidden}
+.hero-inner{max-width:1440px;min-height:570px;margin:auto;padding:64px 64px 44px;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:36px}
+.hero .eyebrow{color:color-mix(in oklch,var(--bg) 65%,var(--fg));margin:0 0 24px}
+.hero h1{font-size:clamp(68px,8vw,112px);line-height:1.15;letter-spacing:10px;margin:0 0 16px;font-weight:400}
+.hero h2{font-size:clamp(24px,2.5vw,34px);letter-spacing:3px;font-weight:400;margin:0 0 24px}
+.hero-copy>p:not(.eyebrow){font-size:14px;line-height:2.1;color:color-mix(in oklch,var(--bg) 74%,var(--fg));max-width:32em}
+.hero-actions{display:flex;gap:22px;align-items:center;margin:32px 0 26px;flex-wrap:wrap}
+.primary-link{display:inline-flex;align-items:center;gap:34px;padding:13px 22px;background:var(--bg);color:var(--fg);font-size:14px;text-decoration:none;min-height:50px}
+.primary-link:hover{background:var(--surface);color:var(--fg)}.secondary-link{font-size:13px;color:var(--bg)}.secondary-link:hover{color:var(--surface)}
+.hero-foot{font:10px/1.8 var(--font-mono);letter-spacing:1px;color:color-mix(in oklch,var(--bg) 55%,var(--fg))}
+.hero-figure{margin:0;position:relative}.hero-figure svg{width:100%;overflow:visible}.hero-figure figcaption{text-align:right;font-size:10px;color:color-mix(in oklch,var(--bg) 60%,var(--fg));letter-spacing:1px;margin-top:8px}
+.terrain{fill:none;stroke:var(--bg);stroke-width:1;opacity:.12}.route-line{fill:none;stroke:var(--bg);stroke-width:2;stroke-dasharray:5 6;opacity:.7}.route-dot{fill:var(--bg);stroke:var(--fg);stroke-width:4}.route-label{fill:var(--bg);font:14px var(--font-body)}.route-date{fill:var(--bg);font:10px var(--font-mono);opacity:.6}.figure-caption{fill:var(--bg);font:10px var(--font-mono);letter-spacing:2px;opacity:.5}
+.phase-road{max-width:1312px;margin:0 auto;padding:42px 0 50px;border-bottom:1px solid var(--border)}
+.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:25px}.section-heading h2{font-size:28px;margin:5px 0 0;font-weight:400}.section-heading p{font-size:12px;color:var(--muted);margin:0}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.phase{position:relative;padding:23px 28px 20px 0;text-decoration:none;border-top:2px solid var(--fg)}
+.phase+.phase{padding-left:28px;border-left:1px solid var(--border)}.phase time{font:12px var(--font-mono);color:var(--muted)}
+.phase h3{font-size:23px;margin:13px 0 10px;font-weight:400}.phase p{font-size:13px;line-height:1.9;color:var(--muted);margin:0 0 20px;max-width:27em}.phase .phase-foot{display:flex;justify-content:space-between;gap:15px;font-size:12px}.phase b{font-weight:400}.phase:hover{background:var(--surface);color:var(--fg)}.phase:hover .phase-foot{color:var(--accent)}
+.layout{max-width:1312px;margin:auto;display:grid;grid-template-columns:218px minmax(0,1fr);gap:60px;padding:50px 0 80px;align-items:start}
+.sidebar{position:sticky;top:108px;align-self:start}.sidebar-title{margin:0 0 20px}.sidebar nav{display:flex;flex-direction:column;gap:2px}.sidebar nav a{display:flex;align-items:center;gap:18px;min-height:46px;padding:9px 12px;text-decoration:none;font-size:13px}.sidebar nav .num{font-size:10px;color:var(--muted)}.sidebar nav a[aria-current="page"]{background:var(--fg);color:var(--surface)}.sidebar nav a[aria-current="page"] .num{color:var(--surface)}.sidebar nav a:hover:not([aria-current]){background:var(--surface)}
+.sidebar details{border-top:1px solid var(--border);margin-top:26px;padding-top:18px;font-size:12px;color:var(--muted)}.sidebar summary{cursor:pointer;min-height:44px}.sidebar p{margin:8px 0;line-height:1.9}.sidebar ul{padding-left:18px}.mobile-nav-toggle{display:none}
+main{min-width:0}.reading-top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 0 20px;border-bottom:1px solid var(--border);margin-bottom:35px}.reading-top p{margin:0}.reading-top small{font-size:11px;color:var(--muted)}
+.chapter{max-width:820px;padding-bottom:30px}.chapter h2{font-size:clamp(28px,3.2vw,42px);font-weight:400;margin:0 0 28px;letter-spacing:1px}
+.chapter h3{font-size:25px;margin:48px 0 18px;padding-top:22px;border-top:1px solid var(--border);font-weight:500}
+.chapter h4{font-size:19px;margin:30px 0 12px}.chapter p{margin:18px 0;line-height:2.05;font-size:15px}
+.chapter>p:first-of-type{font-size:18px;line-height:1.9;padding:22px 26px;background:var(--surface);border-left:3px solid var(--accent);margin:0 0 25px}
+.chapter>p:first-of-type strong{font-weight:400}.chapter ul,.chapter ol{padding-left:23px}.chapter li{margin:12px 0;font-size:15px;line-height:2}
+.chapter code{font:12px var(--font-mono);background:color-mix(in oklch,var(--fg) 5%,var(--bg));padding:3px 5px;overflow-wrap:anywhere}
+.chapter a[href^="#sources--"],#step-body a[href^="#sources--"]{font:11px var(--font-mono);vertical-align:super;margin:0 3px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--border)}
+.chapter a[href^="#sources--"]:hover{color:var(--accent);border-color:var(--accent)}
+.chapter details{border-bottom:1px solid var(--border);padding:8px 0}.chapter details:first-of-type{border-top:1px solid var(--border)}
+.chapter summary{cursor:pointer;min-height:64px;padding:16px 12px 16px 0;font-weight:500;line-height:1.9}.chapter details[open]{background:var(--surface);padding:10px 20px}.chapter details p{font-size:14px;color:var(--muted)}
+.search-results{min-height:50vh}.search-results h2{font:32px var(--font-display);margin:0 0 20px}.search-meta{font-size:13px;color:var(--muted)}.result{display:block;text-decoration:none;padding:24px 0;border-top:1px solid var(--border);max-width:820px}.result strong{display:block;font:22px var(--font-display)}.result p{font-size:14px;color:var(--muted);margin:10px 0}.result:hover strong{text-decoration:underline}mark{background:color-mix(in oklch,var(--accent) 15%,var(--surface));color:var(--fg)}
+.feature-link{background:var(--fg);color:var(--bg);padding:30px 34px;margin:0 0 44px;display:grid;grid-template-columns:1fr auto;gap:25px;text-decoration:none}.feature-link h2{font-size:28px;font-weight:400;margin:8px 0 10px}.feature-link p{font-size:13px;opacity:.75;margin:0}.feature-link .eyebrow{color:var(--bg);opacity:.65}.feature-link .feature-arrow{font:48px var(--font-display);align-self:center}.feature-link:hover{color:var(--surface);background:color-mix(in oklch,var(--fg) 92%,var(--accent))}
+.lab{margin-bottom:48px}.lab-header{margin-bottom:22px;display:flex;justify-content:space-between;align-items:end;gap:20px}.lab-header h2{font-size:32px;font-weight:400;margin:8px 0}.lab-header p{font-size:12px;color:var(--muted);margin:0}.lab-count{font:44px var(--font-display);line-height:1.2;white-space:nowrap}.lab-count small{font:15px var(--font-mono);color:var(--muted)}
+.step-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-bottom:1px solid var(--border);margin-bottom:0}.step-choices button{background:transparent;border:0;border-bottom:3px solid transparent;color:var(--muted);min-height:62px;padding:10px 8px;font-size:13px}.step-choices button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:bold}.step-choices button:hover{background:var(--surface)}
+.lab-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--border);border-top:0;background:var(--surface)}
+.river-figure{margin:0;padding:20px;align-self:start}.river-figure svg{width:100%}.river-figure figcaption{font-size:10px;color:var(--muted);line-height:1.8;text-align:center;margin:6px 0 8px}
+.river-band{stroke:var(--border);stroke-width:38;opacity:.45;fill:none}.river-center{stroke:var(--muted);stroke-width:1;opacity:.3;fill:none}.bank-label{fill:var(--muted);font:12px var(--font-body)}.cross-line{stroke:var(--border);stroke-width:2;fill:none}.cross-line.active{stroke:var(--accent);stroke-width:3}.cross-date{fill:var(--muted);font:11px var(--font-mono)}.cross-date.active{fill:var(--accent);font-weight:bold}.cross-dot{fill:var(--border);stroke:var(--surface);stroke-width:3}.cross-dot.active{fill:var(--accent)}.cross-arrow{fill:var(--accent)}
+#step-panel{padding:25px 25px 20px;border-left:1px solid var(--border)}#step-title{font:23px/1.6 var(--font-display);margin:0 0 18px}#step-body p{font-size:13px;line-height:2;margin:13px 0}#step-body p:first-child{font:11px/1.8 var(--font-mono);color:var(--muted)}#step-body strong{font-weight:600}
+.step-controls{display:flex;justify-content:space-between;gap:15px;margin-top:18px}.step-controls button{background:transparent;border:1px solid var(--border);padding:8px 18px;min-height:44px;color:var(--fg);font-size:12px}.step-controls button:not(:disabled):hover{background:var(--fg);color:var(--surface)}
+.chapter-end{display:flex;justify-content:space-between;gap:18px;border-top:1px solid var(--border);padding-top:24px;max-width:820px;margin-top:25px}.chapter-end button{border:0;background:transparent;padding:10px 0;color:var(--fg);font-size:13px;text-align:left;min-height:44px}.chapter-end button:hover:not(:disabled){color:var(--accent)}
+footer{max-width:1312px;margin:0 auto 32px;padding:28px 0;border-top:1px solid var(--border);display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;font-size:11px;color:var(--muted)}footer strong{font:18px var(--font-display);color:var(--fg);letter-spacing:3px}
+.screen-reader{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}[hidden]{display:none!important}
+@media(min-width:1500px){.hero-inner{min-height:610px}}
+@media(max-width:1400px){.phase-road,.layout,footer{margin-left:48px;margin-right:48px}.hero-inner{padding-left:48px;padding-right:48px}.layout{gap:42px;grid-template-columns:190px minmax(0,1fr)}}
+@media(max-width:1100px){.top-links{display:none}.searchbox{margin-left:auto}.hero-inner{gap:18px}.hero h1{font-size:84px}.layout{grid-template-columns:170px minmax(0,1fr);gap:32px}.lab-grid{grid-template-columns:1fr}.river-figure{max-width:450px;margin:auto;width:100%}#step-panel{border-left:0;border-top:1px solid var(--border)}}
+@media(max-width:920px){.topbar-inner{padding:12px 20px;gap:14px;flex-wrap:wrap;min-height:70px}.brand strong{font-size:15px}.brand small{font-size:8px}.searchbox{width:210px}.print-btn{display:none}.hero-inner{grid-template-columns:1fr;padding:42px 24px 22px;gap:0;min-height:0}.hero h1{font-size:80px}.hero h2{font-size:27px}.hero-copy>p:not(.eyebrow){font-size:13px}.hero-actions{margin:24px 0}.hero-figure{max-width:560px;width:100%;margin:12px auto 0}.hero-figure figcaption{text-align:center}.phase-road,.layout,footer{margin-left:24px;margin-right:24px}.phase-road{padding:28px 0}.section-heading{align-items:start;flex-direction:column;gap:8px}.phases{grid-template-columns:1fr}.phase,.phase+.phase{padding:20px 0;border-left:0}.phase h3{font-size:23px;margin:6px 0}.phase p{max-width:none;margin-bottom:12px}.phase .phase-foot{margin-top:12px}.layout{grid-template-columns:1fr;gap:26px;padding:28px 0 48px}.sidebar{position:static}.sidebar-title,.sidebar details{display:none}.mobile-nav-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--border);padding:12px 16px;min-height:48px;color:var(--fg);font-size:13px}.sidebar nav{display:none;background:var(--surface);padding:10px}.sidebar.open nav{display:flex}.sidebar nav a{min-height:44px}.reading-top{margin-bottom:26px;padding-bottom:16px}.reading-top small{display:none}.chapter h2{font-size:29px}.chapter h3{font-size:22px}.chapter p,.chapter li{font-size:15px}.chapter>p:first-of-type{font-size:16px;padding:20px}.feature-link{padding:24px;margin-bottom:28px}.feature-link h2{font-size:24px}.lab-header h2{font-size:26px}.lab-count{font-size:34px}.lab-header{align-items:start}.step-choices{grid-template-columns:1fr}.step-choices button{min-height:46px;border-bottom-width:2px}.lab-grid{grid-template-columns:1fr}.river-figure{padding:18px;width:100%;max-width:430px}#step-panel{padding:22px}.chapter-end{flex-wrap:wrap}.chapter li{overflow-wrap:anywhere}footer{font-size:10px}.hero-foot{font-size:9px}}
+@media(max-width:480px){.topbar-inner{gap:10px}.searchbox{width:100%;order:3}.topbar{position:relative}.hero h1{font-size:72px}.hero-inner{padding-top:32px}.hero .eyebrow{font-size:9px}.hero h2{font-size:23px}.hero-figure{margin-top:25px}.hero-figure figcaption{font-size:9px}.hero-actions{gap:15px}.primary-link{padding:11px 18px;font-size:13px}.section-heading h2{font-size:25px}.phase-road,.layout,footer{margin-left:20px;margin-right:20px}.feature-link{grid-template-columns:1fr}.feature-arrow{display:none}.lab-count{font-size:28px}.lab-header p{font-size:11px}.reading-top{font-size:11px}.chapter h2{font-size:27px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:var(--surface);font-size:11pt}.topbar,.hero,.phase-road,.sidebar,.lab,.feature-link,.reading-top,.chapter-end,.search-results,.skip{display:none!important}.layout{display:block;margin:0;padding:0}.chapter[hidden],.chapter{display:block!important;max-width:none;break-before:page}.chapter:first-of-type{break-before:auto}.chapter h2{font-size:23pt}.chapter h3{font-size:16pt;break-after:avoid}.chapter p,.chapter li{font-size:11pt;orphans:3;widows:3}.chapter details{break-inside:avoid}.chapter>p:first-of-type{font-size:12pt}footer{margin:20px 0}a{text-decoration:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#home"><span class="brand-seal" aria-hidden="true">征</span><span><strong>历史学习档案</strong><small>THE LONG MARCH · FIELD NOTES</small></span></a>
+    <div class="top-links"><a href="#overview">三阶段总览</a><a href="#chishui">四渡赤水</a><a href="#review">复习问答</a></div>
+    <div class="searchbox"><label class="screen-reader" for="search">检索整套知识库</label><input id="search" type="search" placeholder="搜索事件、人物、地名" autocomplete="off"><button id="clear" type="button" aria-label="清空搜索">×</button></div>
+    <button class="print-btn" id="print" type="button" title="打印或保存整套知识库为PDF">打印全书 ↗</button>
+  </div>
+</header>
+<section class="hero" id="hero" data-od-id="cover" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">专题 001 / 中国近现代史 / 1934—1936</p>
+      <h1 id="hero-title">长征</h1>
+      <h2>在困境中，寻找出路。</h2>
+      <p>一段不断作出选择的历史。<br>从第五次反“围剿”到遵义，从赤水河畔到陕北，<br>循着事件、决策与人的代价，理解这场转折。</p>
+      <div class="hero-actions"><a class="primary-link" href="#stage-one">开始阅读第一阶段 <span aria-hidden="true">↗</span></a><a class="secondary-link" href="#chishui">进入四渡赤水讲解 →</a></div>
+      <div class="hero-foot">三个阶段详解 / 四渡赤水互动专题<br>2026.11.01 整理 · 基于公开党史与军事史资料</div>
+    </div>
+    <figure class="hero-figure">
+      <svg viewBox="0 0 640 490" role="img" aria-labelledby="journey-title journey-desc">
+        <title id="journey-title">长征主要时间节点</title><desc id="journey-desc">按时间串联1934年出发、1935年遵义会议、渡过金沙江、到达吴起镇和1936年三大主力会师。此图是时间顺序插画，不是地图。</desc>
+        <g class="terrain">
+          <path d="M30 350 C-25 250 110 290 70 170 S150 0 235 55 310 10 370 45 450 115 530 60 650 120 615 200 680 280 585 340 510 490 420 440 350 490 260 450 140 490 100 410 35 430 30 350Z"/>
+          <path d="M55 340 C0 250 140 275 95 180 S160 35 235 80 310 35 365 70 445 140 520 90 615 140 590 200 645 270 560 320 490 455 420 415 345 460 270 425 165 455 130 390 65 410 55 340Z"/>
+          <path d="M80 330 C30 245 160 260 120 190 S170 65 235 105 315 60 360 95 440 160 505 120 585 160 565 205 615 260 540 305 470 425 420 390 345 435 280 400 190 425 160 370 90 390 80 330Z"/>
+          <path d="M110 320 C65 245 185 250 150 205 S180 95 240 135 310 90 355 125 435 190 490 150 555 180 540 215 580 250 515 290 455 395 420 365 345 405 290 375 210 390 190 350 115 370 110 320Z"/>
+          <path d="M145 310 C100 245 205 245 180 220 S195 130 250 165 305 125 355 160 425 220 475 185 520 205 515 225 545 250 490 275 435 360 415 340 345 375 300 350 235 360 220 325 150 345 145 310Z"/>
+          <path d="M180 300 C140 250 230 240 215 230 S220 170 265 195 310 160 355 190 425 245 455 220 485 225 480 240 510 250 465 260 420 330 400 320 350 345 310 325 260 335 250 305 190 320 180 300Z"/>
+          <path d="M235 285 C200 240 280 245 265 225 S290 200 330 220 350 205 380 235 435 265 425 285 395 285 370 305 330 290 300 300 255 285 235 285Z"/>
+        </g>
+        <path class="route-line" d="M105 381 C180 430 240 330 222 296 S170 232 258 231 380 295 382 211 350 123 452 137 540 130 539 67"/>
+        <g><circle class="route-dot" cx="105" cy="381" r="6"/><text class="route-label" x="45" y="357">离开中央苏区</text><text class="route-date" x="45" y="335">1934.10</text></g>
+        <g><circle class="route-dot" cx="222" cy="296" r="6"/><text class="route-label" x="130" y="272">遵义会议</text><text class="route-date" x="130" y="250">1935.01</text></g>
+        <g><circle class="route-dot" cx="382" cy="211" r="6"/><text class="route-label" x="400" y="220">渡过金沙江</text><text class="route-date" x="400" y="196">1935.05</text></g>
+        <g><circle class="route-dot" cx="452" cy="137" r="6"/><text class="route-label" x="340" y="115">到达吴起镇</text><text class="route-date" x="340" y="93">1935.10</text></g>
+        <g><circle class="route-dot" cx="539" cy="67" r="6"/><text class="route-label" x="447" y="42">三大主力会师</text><text class="route-date" x="447" y="20">1936.10</text></g>
+        <text class="figure-caption" x="40" y="470">A JOURNEY OF DECISIONS</text>
+      </svg>
+      <figcaption>时间节点意象图 · 不表示真实地理位置、路线或距离</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="phase-road" id="phase-road" data-od-id="three-phases" aria-labelledby="phase-title">
+  <div class="section-heading"><div><span class="eyebrow">READ THE HISTORY IN THREE ACTS</span><h2 id="phase-title">先看全局，再走进每一次选择。</h2></div><p>以中央红军为主线的学习划分</p></div>
+  <div class="phases">
+    <a class="phase" href="#stage-one"><time>01 / 1934.10 — 1935.01</time><h3>被迫转移，酝酿转折</h3><p>为什么第五次反“围剿”失败？从湘江到遵义，指挥方式怎样逐步改变？</p><div class="phase-foot"><b>第一阶段 · 详细解读</b><span aria-hidden="true">↗</span></div></a>
+    <a class="phase" href="#stage-two"><time>02 / 1935.01 — 1935.10</time><h3>在机动中，寻找出路</h3><p>四渡赤水如何争取主动？越过雪山草地后，为什么还需要稳定的落脚点？</p><div class="phase-foot"><b>第二阶段 · 详细解读</b><span aria-hidden="true">↗</span></div></a>
+    <a class="phase" href="#stage-three"><time>03 / 1935.10 — 1936.10</time><h3>落脚西北，主力会合</h3><p>从直罗镇、东征西征到甘孜会师，理解各路主力怎样重新走到一起。</p><div class="phase-foot"><b>第三阶段 · 详细解读</b><span aria-hidden="true">↗</span></div></a>
+  </div>
+</section>
+<div class="layout" id="reading-layout">
+  <aside class="sidebar" aria-label="阅读导航">
+    <p class="sidebar-title eyebrow">CONTENTS / 阅读目录</p>
+    <button type="button" class="mobile-nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="chapter-nav"><span id="mobile-label">阅读目录</span><span aria-hidden="true">＋</span></button>
+    <nav id="chapter-nav" aria-label="章节">@@NAV@@</nav>
+    <details><summary>怎样阅读这套知识库</summary><p>正文中来源编号可直接跳转资料目录。复习页先作答，再展开答案。</p><p>史实、解释与证据边界分开记录；三个阶段均有详细讲解。</p></details>
+  </aside>
+  <main id="main" tabindex="-1">
+    <p class="screen-reader" id="live" role="status" aria-live="polite"></p>
+    <div class="reading-top" id="reading-top"><p class="eyebrow" id="reading-label">FIELD NOTES / 阅读入口</p><small>先理解处境，再评价选择。</small></div>
+    <a class="feature-link" id="home-feature" href="#chishui"><div><span class="eyebrow">特别专题 / INTERACTIVE EXPLAINER</span><h2>四渡赤水，为什么厉害？</h2><p>四次渡河，逐次观察处境、行动与局势变化。</p></div><span class="feature-arrow" aria-hidden="true">↗</span></a>
+    <section class="search-results" id="results" data-od-id="search" aria-label="搜索结果" hidden></section>
+    <section class="lab" id="lab" data-od-id="crossing-explorer" aria-labelledby="lab-title" hidden>
+      <div class="lab-header"><div><span class="eyebrow">1935 / DECISIONS IN MOTION</span><h2 id="lab-title">四次渡河，局势怎样改变？</h2><p>选择一个阶段，同时阅读行动示意与决策说明。</p></div><div class="lab-count"><span id="step-count">01</span><small> / 04</small></div></div>
+      <div class="step-choices" role="group" aria-label="选择渡河阶段"><button type="button" data-step="0">01 一渡 · 西渡</button><button type="button" data-step="1">02 二渡 · 东返</button><button type="button" data-step="2">03 三渡 · 西渡</button><button type="button" data-step="3">04 四渡 · 东返</button></div>
+      <div class="lab-grid">
+        <figure class="river-figure">
+          <svg viewBox="0 0 420 440" role="img" aria-labelledby="cross-title cross-desc"><title id="cross-title">四渡赤水的行动方向示意</title><desc id="cross-desc">自上而下表示一月至三月的四次行动，西渡、东渡交替。高亮线条对应当前选择，不表示真实渡口位置或距离。</desc>
+            <path class="river-band" d="M220 45 C160 95 260 130 205 185 S260 265 205 315 240 365 205 402"/><path class="river-center" d="M220 45 C160 95 260 130 205 185 S260 265 205 315 240 365 205 402"/>
+            <text class="bank-label" x="35" y="30">西侧方向</text><text class="bank-label" x="315" y="30">东侧方向</text><text class="bank-label" x="188" y="425">赤水河</text>
+            <defs><marker id="cross-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="cross-arrow" d="M0 0 L10 5 L0 10Z"/></marker></defs>
+            <g data-cross="0"><text class="cross-date" x="38" y="75">01.29 / 一渡</text><path class="cross-line" d="M355 102 C290 81 150 125 65 102"/><circle class="cross-dot" cx="355" cy="102" r="5"/></g>
+            <g data-cross="1"><text class="cross-date" x="38" y="165">02.18—21 / 二渡</text><path class="cross-line" d="M65 192 C150 214 295 173 355 192"/><circle class="cross-dot" cx="65" cy="192" r="5"/></g>
+            <g data-cross="2"><text class="cross-date" x="38" y="255">03.16—17 / 三渡</text><path class="cross-line" d="M355 282 C280 261 155 304 65 282"/><circle class="cross-dot" cx="355" cy="282" r="5"/></g>
+            <g data-cross="3"><text class="cross-date" x="38" y="345">03.21—22 / 四渡</text><path class="cross-line" d="M65 372 C155 394 285 350 355 372"/><circle class="cross-dot" cx="65" cy="372" r="5"/></g>
+          </svg>
+          <figcaption>按时间自上而下排列 · 简化主力行动方向<br>不表示真实地形、渡口位置或间距</figcaption>
+        </figure>
+        <div id="step-panel" aria-live="polite"><h3 id="step-title"></h3><div id="step-body"></div></div>
+      </div>
+      <div class="step-controls"><button type="button" id="prev">← 上一次渡河</button><button type="button" id="next">下一次渡河 →</button></div>
+    </section>
+    @@ARTICLES@@
+    <div class="chapter-end" id="chapter-end"><button type="button" id="previous-chapter">← 上一章</button><button type="button" id="next-chapter">下一章 →</button></div>
+  </main>
+</div>
+<footer><strong>长征 · 学习档案</strong><span>作者：张力 · AI 辅助整理 / 编写时间：2026-11-01</span><span>史实有出处 · 解释有边界 · 可离线阅读</span></footer>
+<script>
+'use strict';
+const steps=@@STEPS@@;
+const chapters=[...document.querySelectorAll('.chapter')];
+const search=document.getElementById('search'),results=document.getElementById('results'),live=document.getElementById('live'),lab=document.getElementById('lab');
+const hero=document.getElementById('hero'),phaseRoad=document.getElementById('phase-road'),homeFeature=document.getElementById('home-feature');
+const sidebar=document.querySelector('.sidebar'),navToggle=document.getElementById('nav-toggle');
+let activeStep=0,activeChapter='home';
+const reduceMotion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+function closeNav(){sidebar.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+function showStep(i){
+  activeStep=Math.max(0,Math.min(steps.length-1,i));
+  document.getElementById('step-count').textContent=String(activeStep+1).padStart(2,'0');
+  document.getElementById('step-title').textContent=steps[activeStep].label;
+  document.getElementById('step-body').innerHTML=steps[activeStep].body;
+  document.querySelectorAll('[data-step]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.step)===activeStep)));
+  document.querySelectorAll('[data-cross]').forEach(g=>{const active=Number(g.dataset.cross)===activeStep;g.querySelectorAll('path,circle,text').forEach(el=>el.classList.toggle('active',active));const p=g.querySelector('path');if(active)p.setAttribute('marker-end','url(#cross-arrow)');else p.removeAttribute('marker-end');});
+  document.getElementById('prev').disabled=activeStep===0;document.getElementById('next').disabled=activeStep===steps.length-1;
+  document.getElementById('cross-desc').textContent=`当前选择${steps[activeStep].label}。自上而下按时间排列，高亮线条表示简化行动方向，不表示真实地理位置。`;
+}
+function showChapter(id,anchor,focus=false){
+  const chapter=document.getElementById(id);if(!chapter||!chapter.matches('.chapter'))return;
+  activeChapter=id;search.value='';results.hidden=true;lab.hidden=id!=='chishui';
+  hero.hidden=id!=='home';phaseRoad.hidden=id!=='home';homeFeature.hidden=id!=='home';
+  document.getElementById('chapter-end').hidden=false;
+  chapters.forEach(c=>c.hidden=c!==chapter);
+  document.querySelectorAll('[data-nav]').forEach(a=>a.dataset.nav===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  document.title=chapter.dataset.label+' · 长征历史学习档案';
+  document.getElementById('mobile-label').textContent='阅读目录 / '+chapter.dataset.label;
+  document.getElementById('reading-label').textContent='FIELD NOTES / '+chapter.dataset.label;
+  const index=chapters.indexOf(chapter);
+  const previous=document.getElementById('previous-chapter'),next=document.getElementById('next-chapter');
+  previous.disabled=index===0;previous.textContent=index?'← '+chapters[index-1].dataset.label:'已是阅读入口';
+  next.disabled=index===chapters.length-1;next.textContent=index<chapters.length-1?chapters[index+1].dataset.label+' →':'已到最后一章';
+  live.textContent='正在阅读：'+chapter.dataset.label;closeNav();
+  if(focus){
+    const target=anchor&&anchor!==id?document.getElementById(anchor):(id==='home'?hero:id==='chishui'?lab:chapter);
+    const details=target.closest('details');if(details)details.open=true;
+    target.setAttribute('tabindex','-1');target.focus({preventScroll:true});
+    const offset=innerWidth<=480?20:100;
+    window.scrollTo({top:Math.max(0,target.getBoundingClientRect().top+scrollY-offset),behavior:reduceMotion()?'auto':'smooth'});
+  }
+}
+function route(focus=false){
+  let target;try{target=decodeURIComponent(location.hash.slice(1))||'home';}catch{target='home';}
+  const el=document.getElementById(target),chapter=el&&(el.matches('.chapter')?el:el.closest('.chapter'));
+  showChapter(chapter?chapter.id:'home',chapter?target:null,focus);
+}
+const searchRecords=[];
+chapters.forEach(c=>c.querySelectorAll('p,li,summary,h2,h3,h4').forEach((el,i)=>{const text=el.textContent.trim();if(!text)return;if(!el.id)el.id=c.id+'--text'+i;searchRecords.push({chapter:c.id,label:c.dataset.label,id:el.id,text});}));
+function highlighted(text,q){
+  const f=document.createDocumentFragment();let pos=0;const lower=text.toLocaleLowerCase(),needle=q.toLocaleLowerCase();
+  for(let i=lower.indexOf(needle);i!==-1;i=lower.indexOf(needle,pos)){f.append(document.createTextNode(text.slice(pos,i)));const m=document.createElement('mark');m.textContent=text.slice(i,i+q.length);f.append(m);pos=i+q.length;}
+  f.append(document.createTextNode(text.slice(pos)));return f;
+}
+function runSearch(){
+  const q=search.value.trim();if(!q){route(false);return;}
+  const firstSearch=results.hidden;
+  chapters.forEach(c=>c.hidden=true);lab.hidden=true;hero.hidden=true;phaseRoad.hidden=true;homeFeature.hidden=true;document.getElementById('chapter-end').hidden=true;
+  results.hidden=false;results.replaceChildren();document.getElementById('reading-label').textContent='SEARCH / 全文检索';
+  document.querySelectorAll('[data-nav]').forEach(a=>a.removeAttribute('aria-current'));
+  const hits=searchRecords.filter(r=>r.text.toLocaleLowerCase().includes(q.toLocaleLowerCase()));
+  const h=document.createElement('h2');h.textContent='从一个问题，找到线索。';results.append(h);
+  const meta=document.createElement('p');meta.className='search-meta';meta.textContent=hits.length?`找到 ${hits.length} 处匹配${hits.length>60?'，显示前60处':''}`:'没有匹配内容，可以换一个人物、地名或事件名称。';results.append(meta);live.textContent=meta.textContent;
+  hits.slice(0,60).forEach(r=>{const a=document.createElement('a');a.className='result';a.href='#'+r.id;const title=document.createElement('strong');title.textContent=r.label;const p=document.createElement('p');const at=r.text.toLocaleLowerCase().indexOf(q.toLocaleLowerCase()),start=Math.max(0,at-50);const excerpt=(start?'…':'')+r.text.slice(start,start+180)+(r.text.length>start+180?'…':'');p.append(highlighted(excerpt,q));a.append(title,p);results.append(a);});
+  if(firstSearch)window.scrollTo({top:0,behavior:'instant'});
+}
+document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>showStep(Number(b.dataset.step))));
+document.getElementById('prev').addEventListener('click',()=>showStep(activeStep-1));document.getElementById('next').addEventListener('click',()=>showStep(activeStep+1));
+search.addEventListener('input',runSearch);document.getElementById('clear').addEventListener('click',()=>{search.value='';route(false);search.focus();});
+navToggle.addEventListener('click',()=>{const expanded=sidebar.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(expanded));});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.classList.contains('skip'))return;e.preventDefault();if(location.hash===a.getAttribute('href'))route(true);else location.hash=a.getAttribute('href');});
+window.addEventListener('hashchange',()=>route(true));
+document.getElementById('previous-chapter').addEventListener('click',()=>{const i=chapters.findIndex(c=>c.id===activeChapter);if(i>0)location.hash=chapters[i-1].id;});
+document.getElementById('next-chapter').addEventListener('click',()=>{const i=chapters.findIndex(c=>c.id===activeChapter);if(i<chapters.length-1)location.hash=chapters[i+1].id;});
+let printedDetails=[];
+window.addEventListener('beforeprint',()=>{printedDetails=[...document.querySelectorAll('.chapter details')].filter(d=>!d.open);printedDetails.forEach(d=>d.open=true);});
+window.addEventListener('afterprint',()=>printedDetails.forEach(d=>d.open=false));document.getElementById('print').addEventListener('click',()=>window.print());
+showStep(0);route(false);
+</script>
+</body>
+</html>
