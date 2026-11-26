@@ -1,12 +1,17 @@
 ﻿# 知识库总索引
 
-> 最后更新：2026-11-01（新增长征历史专题）
+> 最后更新：2026-11-26（新增益模 NEM 送检与首版次测评分类）
 
 ## 项目文档 (01-projects)
 
 | 项目 | 文档 | 更新日期 |
 |------|------|----------|
 | EMan | [EMan技术架构与技能专题分析](knowledge-base/01-projects/EMan/EMan技术架构与技能专题分析.md) | 2026-07-02 |
+| EMan | [益模NEM送检与首版次测评材料分类总览](../01-projects/EMan/送检测评/材料分类总览.md) | 2026-11-26 |
+| EMan | [V6.0功能清单与源码包映射](../01-projects/EMan/送检测评/V6.0功能清单与源码包映射.md) | 2026-11-26 |
+| EMan | [NEM 2026-11-26 源码送检包与成分检测](../01-projects/EMan/送检测评/2026-11-26源码送检与成分检测.md) | 2026-11-26 |
+| EMan | [首版次测评结论摘要（V2.0 与 V6.0）](../01-projects/EMan/送检测评/首版次测评结论摘要.md) | 2026-11-26 |
+| EMan | [EMOM V2.5 SBOM 成分标准](../01-projects/EMan/送检测评/EMOM-V2.5-SBOM成分标准.md) | 2026-11-26 |
 | MBM | [MBM-Backend项目架构与Skill技能体系总览](knowledge-base/01-projects/MBM/项目架构与Skill技能体系总览.md) | 2026-07-02 |
 | MBM | [MBM产品线2026年Q2发版说明汇总（MBM模具行业包/EAdjust智能调机/MBM630零部件）](knowledge-base/01-projects/MBM/2026Q2发版说明汇总.md) | 2026-07-10 |
 | 厦门华尔达 | [EMAN与金蝶云星空系统集成_接口详细设计](knowledge-base/01-projects/厦门华尔达/EMAN与金蝶云星空系统集成_接口详细设计.md) | 2026-07-03 |
